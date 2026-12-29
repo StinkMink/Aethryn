@@ -501,3 +501,17 @@ THL (TH + L) is approved as a two-consonant syllable onset cluster in both Every
 SHL (SH + L) is approved as a two-consonant syllable onset cluster in both Everyday and Formal registers. The voiceless postalveolar fricative /ʃ/ transitions into alveolar lateral approximant /l/. Postalveolar frication resolves into lateral airflow, preserving a distinct fricative release before the liquid. This approval applies only to onset position and does not approve SHL as a coda.
 ZHR (ZH + R) is approved as a two-consonant syllable onset cluster in both Everyday and Formal registers. The voiced postalveolar fricative /ʒ/ transitions into Aethryn's tapped or rolled R. Voiced postalveolar frication transitions into a distinct rhotic articulation, creating a smooth voiced fricative-to-liquid onset. This approval applies only to onset position and does not approve ZHR as a coda.
 ZHL (ZH + L) is approved as a two-consonant syllable onset cluster in both Everyday and Formal registers. The voiced postalveolar fricative /ʒ/ transitions into alveolar lateral approximant /l/. Voiced postalveolar frication transitions into lateral airflow, preserving a clear manner change and a smooth voiced onset. This approval applies only to onset position and does not approve ZHL as a coda.
+
+## Q-initial two-consonant onset pronunciation review (2026-12-29)
+
+The current approved Formal-only Q-initial onset set was reviewed for articulatory clarity and suitability for Everyday speech. The earlier working estimate of 19 remaining clusters was stale; the canonical inventory contains eleven approved Q-initial onsets still marked Formal-only: QNG, QCH, QGH, QTS, QTZ, QP, QB, QT, QD, QH, and QJ. The following review retains their existing Formal-only status; Everyday eligibility remains open for future reconsideration.
+
+- QNG: preserve the uvular stop release before the velar nasal begins. The nearby posterior places are manageable because the sequence changes from oral closure to nasal resonance, but the compact back-of-mouth articulation remains marked.
+- QCH and QGH: preserve the complete uvular closure and release before the velar fricative. Their neighboring posterior places make the transition distinctive but require careful separation; GH retains its voiced frication.
+- QTS and QTZ: keep the uvular stop distinct from the following affricate. The affricate's sustained sibilant or lateral release must remain audible rather than being absorbed into the Q release.
+- QP and QB: articulate two sequential closures, first uvular and then bilabial. QB additionally requires the transition into the voiced bilabial stop to remain perceptible.
+- QT and QD: articulate the uvular closure before the forward alveolar closure. The tongue-body-to-tongue-tip shift distinguishes the stops; D additionally introduces voicing.
+- QH: retain H as an independently audible glottal fricative after the uvular release. It must not be reduced to mere aspiration or treated as an automatic release feature of Q.
+- QJ: preserve the uvular closure followed by the voiced postalveolar affricate /dʒ/. The affricate's closure and voiced release distinguish it from the initial stop.
+
+QK and QG remain unapproved as onsets and are not part of the approved-cluster inventory reviewed here. Their close posterior stop articulations remain held for separate reconsideration. These pronunciation notes do not alter any coda permissions; onset and coda approvals remain independent.
