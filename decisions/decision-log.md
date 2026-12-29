@@ -17,6 +17,12 @@ This file records decisions explicitly approved by the user. It is a concise ind
 - Adjacent ordinary vowels remain separate sounds; no automatic diphthongs.
 - Default stress is first syllable.
 - Moderate + Complex register-sensitive phonology selected.
+- Syllable templates approved: Everyday (C)(C)V(C)(C); Formal (C)(C)(C)V(C)(C)(C); each syllable has exactly one vowel sound.
+- Everyday uses a defined core of familiar two-consonant clusters; Formal inherits these and adds selected, deliberately approved three-consonant clusters.
+- Cluster legality is position-specific; onset permission does not automatically permit the same cluster in coda position.
+- Initial Everyday onset candidates approved: BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR. This is a starting inventory, not an exhaustive list.
+- TH, SH, and ZH count as one consonant and may participate in pronounceable clusters; exact combinations remain to be reviewed.
+- Formal three-consonant examples STR, SKR, THR, SPR are illustrative candidates, not a finalized complete inventory.
 - Complete user-supplied glyph archive is authoritative; artwork still needs to be committed.
 
 ## Word formation
