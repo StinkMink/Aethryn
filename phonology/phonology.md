@@ -64,13 +64,15 @@ Here, C represents one consonant and V one vowel sound. TH, SH, and ZH each coun
 
 ### Initial Everyday syllable-onset candidates
 
-The following two-consonant opening clusters are approved as the initial candidate inventory, not as an exhaustive list:
+The following two-consonant opening clusters are approved as the initial inventory, not as an exhaustive list:
 
-BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR.
+BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR, THR, SHR.
 
-TH, SH, and ZH are single consonants and may participate in clusters where the resulting combination is comfortable to pronounce. Their specific combinations, along with the full onset inventory, still require deliberate review.
+THR (TH + R) and SHR (SH + R) are approved Everyday onset clusters. Because TH and SH each count as one consonant, both are two-consonant clusters.
 
-Formal three-consonant onset examples under consideration include STR, SKR, THR, and SPR. These are examples of the intended expansion, not yet a finalized complete inventory.
+Other combinations involving TH, SH, and ZH remain subject to individual review. THL, SHL, ZHR, and ZHL are reserved for possible Formal use and testing; they are not approved clusters.
+
+Formal three-consonant onset examples under consideration include STR, SKR, and SPR. These are examples of the intended expansion, not a finalized complete inventory.
 
 Coda (syllable-ending) clusters have a separate inventory that remains to be developed.
 
