@@ -22,7 +22,7 @@ This file records decisions explicitly approved by the user. It is a concise ind
 - Cluster legality is position-specific; onset permission does not automatically permit the same cluster in coda position.
 - Initial Everyday onset inventory approved: BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR, THR, SHR. This is a starting inventory, not an exhaustive list.
 - THR (TH + R) and SHR (SH + R) are approved Everyday two-consonant onset clusters; TH and SH each count as one consonant.
-- THL (TH + L) and SHL (SH + L) are approved Formal-only two-consonant onset clusters, not part of the Everyday inventory. ZHR and ZHL remain reserved for possible Formal use and testing; they are not approved clusters.
+- THL (TH + L), SHL (SH + L), and ZHR (ZH + R) are approved Formal-only two-consonant onset clusters, not part of the Everyday inventory. ZHL (ZH + L) is not approved and remains excluded pending any future review.
 - Formal three-consonant onset examples STR, SKR, and SPR are illustrative candidates, not a finalized complete inventory.
 - Complete user-supplied glyph archive is authoritative; artwork still needs to be committed.
 
