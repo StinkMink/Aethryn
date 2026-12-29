@@ -84,6 +84,8 @@ DHW (D + H + W) is approved as a Formal-only three-consonant syllable onset clus
 
 DHB (D + H + B) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHB as a coda.
 
+- DHY (D + H + Y) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHY as a coda.
+
 ## 3. Word formation
 
 - Roots represent fundamental concepts rather than only object labels.
