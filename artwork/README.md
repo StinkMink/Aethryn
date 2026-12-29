@@ -1,6 +1,6 @@
 # Approved Glyph Artwork
 
-The user supplied **Aethryn Full.zip**, containing seven original JPEG reference charts, and later supplied the additional `Aethryn Consonants_CH.jpg` expansion sheet. These are the approved visual references for the 28-character alphabet. Preserve the source artwork; do not redraw or reinterpret the glyphs.
+The user supplied **Aethryn Full.zip**, containing seven original JPEG reference charts, and later supplied the additional `Aethryn Consonants_CH.jpg` expansion sheet. These are the approved visual references for the 32-character alphabet. Preserve the source artwork; do not redraw or reinterpret the glyphs.
 
 ## Archive inventory
 
@@ -12,9 +12,15 @@ The user supplied **Aethryn Full.zip**, containing seven original JPEG reference
 6. `Aethryn Consonants_Z, TH.jpg` — Z and TH.
 7. `Aethryn Vowel Reference Chart-2-keep.jpg` — A, E, I, O, U, AE.
 
-The seven original charts cover the original 27-character inventory. The additional `Aethryn Consonants_CH.jpg` sheet documents the approved CH expansion, bringing the alphabet to 28 characters: six vowels and 22 consonants.
+The seven original charts cover the original 27-character inventory. The additional CH, GH, NG, TS, and DH sheets document approved consonant expansions, bringing the alphabet to 32 characters: six vowels and 26 consonants.
 
-8. `Aethryn Consonants_CH.jpg` — dedicated CH consonant glyph, pronounced /x/ as in Scottish “loch.” This separately supplied expansion sheet is committed in this directory.
+8. `Aethryn Consonants_CH.jpg` — dedicated CH consonant glyph, pronounced /x/ as in Scottish “loch.”
+9. `Aethryn Consonants_GH.jpg` — dedicated GH consonant glyph, pronounced /ɣ/, the voiced counterpart to CH /x/.
+10. `Aethryn Consonants_NG.jpg` — dedicated NG consonant glyph, pronounced /ŋ/ as in “sing.”
+11. `Aethryn Consonants_TS.jpg` — dedicated TS consonant glyph, pronounced /ts/ as in the ending of “cats.”
+12. `Aethryn Consonants_DH.jpg` — dedicated DH consonant glyph, pronounced /ð/ as in “this,” the voiced counterpart to TH /θ/.
+
+These separately supplied expansion sheets are committed in this directory.
 
 ## Important handling notes
 
