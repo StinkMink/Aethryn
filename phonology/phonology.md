@@ -79,11 +79,11 @@ Formal three-consonant onset examples under consideration include STR, SKR, and 
 
 The following two-consonant syllable-ending clusters are approved as the initial Everyday coda inventory, not as an exhaustive list:
 
-LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT, NTH, LTH, RTH, STH, MTH.
+LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT, NTH, LTH, RTH, STH, MTH, NCH.
 
-The single consonants TH, SH, and ZH are also approved as valid Everyday syllable codas. Each is one consonant, not a two-consonant cluster. NTH (N + TH), LTH (L + TH), RTH (R + TH), STH (S + TH), and MTH (M + TH) are approved Everyday two-consonant coda clusters; TH counts as one consonant.
+The single consonants TH, SH, and ZH are also approved as valid Everyday syllable codas. Each is one consonant, not a two-consonant cluster. NTH (N + TH), LTH (L + TH), RTH (R + TH), STH (S + TH), MTH (M + TH), and NCH (N + CH) are approved Everyday two-consonant coda clusters. CH and TH each count as one consonant. LCH (L + CH) is approved as a Formal-only two-consonant coda cluster.
 
-Coda legality is independent of onset legality. Approval of an onset cluster does not automatically permit it in coda position. Formal coda clusters and any additional special combinations remain to be reviewed.
+Coda legality is independent of onset legality. Approval of an onset cluster does not automatically permit it in coda position. Other Formal coda clusters and additional special combinations remain to be reviewed.
 
 ## Glyph artwork
 
