@@ -80,6 +80,8 @@ The Formal coda inventory and additional special coda combinations remain under 
 
 **Artwork authority:** The user's supplied glyph artwork is the source of truth for glyph shapes. Do not redraw or reinterpret glyphs from memory. The CH, GH, NG, TS, and DH expansion sheets are committed under `artwork/`; their printed example words are illustrative rather than automatically canonical vocabulary. Stroke order, proportions, and reference-sheet documentation remain to be transcribed from the artwork.
 
+DHW (D + H + W) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHW as a coda.
+
 ## 3. Word formation
 
 - Roots represent fundamental concepts rather than only object labels.
