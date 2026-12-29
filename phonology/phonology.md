@@ -133,3 +133,4 @@ DHZHR (DH + ZH + R) is approved as a Formal-only three-consonant syllable onset 
 DHZHL (DH + ZH + L) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHZHL as a coda.
 
 DHZHM (DH + ZH + M) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHZHM as a coda.
+DHZHN (DH + ZH + N) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHZHN as a coda.
