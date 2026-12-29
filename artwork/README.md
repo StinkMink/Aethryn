@@ -27,8 +27,8 @@ These separately supplied expansion sheets are committed in this directory.
 - The charts are the visual authority for the approved glyph designs.
 - Their printed sample words and glosses are chart examples, not automatically canonical dictionary entries. Reconcile them with the vocabulary specification before adopting them.
 - The charts contain construction and writing notes that should be transcribed carefully when the image files are available in the repository.
-- The original seven-chart archive and its JPEGs are not yet committed; their transfer status is distinct from the separately supplied CH expansion sheet, which is already committed and available at the path above.
+- The original seven-chart archive and all seven JPEGs are committed in this directory, along with the five separately supplied CH, GH, NG, TS, and DH expansion sheets. The full set of 12 reference images is present in the repository.
 
 ## Pending repository task
 
-Commit the original ZIP and all seven original JPEGs under this directory, preserving their exact contents and filenames. Once uploaded, add links to each file here and update the phonology documentation.
+Transcribe the construction and writing notes from the committed reference images, including stroke order, proportions, and any handwritten/printed variants. Preserve the source images unchanged.
