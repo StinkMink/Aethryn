@@ -11,8 +11,11 @@ This file records decisions explicitly approved by the user. It is a concise ind
 
 ## Alphabet and phonology
 
-- 27 approved glyphs: 6 vowels and 21 consonants.
-- TH, SH, ZH each count as one character and one consonant.
+- 28 approved glyphs: 6 vowels and 22 consonants.
+- TH, SH, ZH, and CH each count as one character and one consonant.
+- CH represents the distinctly throaty voiceless velar fricative /x/, as in Scottish “loch”; it has no separate soft pronunciation.
+- CH is available in both Everyday and Formal registers; its dedicated glyph is documented in `artwork/Aethryn Consonants_CH.jpg`.
+- CH onset and coda combinations require separate approval; the letter's approval does not automatically authorize any cluster containing it.
 - AE is /eɪ/ as in “day.”
 - Adjacent ordinary vowels remain separate sounds; no automatic diphthongs.
 - Default stress is first syllable.
@@ -27,7 +30,7 @@ This file records decisions explicitly approved by the user. It is a concise ind
 - Initial Everyday coda inventory approved: LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT, NTH, LTH, RTH. These are two-consonant syllable-ending clusters and the list is an initial inventory, not exhaustive. NTH (N + TH), LTH (L + TH), and RTH (R + TH) are explicitly approved; TH counts as one consonant.
 - TH, SH, and ZH are also approved as single-consonant Everyday syllable codas; each is one consonant, not a cluster.
 - Coda legality is separate from onset legality; onset approval does not automatically permit the same cluster in coda position. Formal coda clusters and additional special coda combinations remain unresolved.
-- Complete user-supplied glyph archive is authoritative; artwork still needs to be committed.
+- User-supplied glyph artwork is authoritative. The CH expansion sheet `artwork/Aethryn Consonants_CH.jpg` is committed; the original seven-chart archive's transfer status remains documented in the artwork README.
 
 ## Word formation
 
