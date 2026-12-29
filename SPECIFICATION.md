@@ -18,12 +18,17 @@ The registers are not separate dialects and do not use different alphabets.
 
 ## 2. Alphabet and phonology
 
-The alphabet contains 27 approved characters:
+The alphabet contains 28 approved characters:
 
 - Vowels (6): A, E, I, O, U, AE.
-- Consonants (21): B, D, F, G, H, J, K, L, M, N, P, R, S, T, V, W, Y, Z, TH, SH, ZH.
+- Consonants (22): B, D, F, G, H, J, K, L, M, N, P, R, S, T, V, W, Y, Z, TH, SH, ZH, CH.
 
-TH, SH, and ZH are each one Aethryn letter and one consonant, even though their Latin transliterations use two letters.
+TH, SH, ZH, and CH are each one Aethryn letter and one consonant, even though their Latin transliterations use two letters.
+
+- CH represents the distinctly throaty voiceless velar fricative /x/, as in Scottish “loch.”
+- CH has no separate soft pronunciation and is available in both Everyday and Formal registers.
+- The dedicated CH glyph is shown in `artwork/Aethryn Consonants_CH.jpg`; that artwork is the visual authority for its shape.
+- CH counts as one consonant in syllable templates and future cluster inventories. Its onset and coda combinations must be approved separately; approval of the letter does not automatically permit clusters containing it.
 
 Vowel values:
 - A as in “father”
@@ -40,7 +45,7 @@ Approved phonological principles:
 - Adjacent ordinary vowels normally form separate syllable nuclei.
 - No automatic vowel-length change from doubled vowels; length is lexical unless a future rule says otherwise.
 - Default stress is on the first syllable unless a marked exception is established.
-- R is lightly tapped or rolled; TH, SH, and ZH have the values represented by “think,” “ship,” and “measure.”
+- R is lightly tapped or rolled; TH, SH, and ZH have the values represented by “think,” “ship,” and “measure.” CH is /x/, as in Scottish “loch.”
 
 The user selected a blend of moderate and complex phonology: Everyday favors flowing, simpler syllable patterns; Formal permits more elaborate clusters, selectively up to three consonants.
 
@@ -63,7 +68,7 @@ Approved cluster policy:
 
 The Formal coda inventory and additional special coda combinations remain under development.
 
-**Artwork authority:** The user's complete approved glyph archive is the source of truth for glyph shapes. Do not redraw or reinterpret glyphs from memory. Stroke order, proportions, and reference-sheet documentation remain to be transferred from that archive.
+**Artwork authority:** The user's supplied glyph artwork is the source of truth for glyph shapes. Do not redraw or reinterpret glyphs from memory. The CH expansion sheet is committed at `artwork/Aethryn Consonants_CH.jpg`; its printed example words are illustrative rather than automatically canonical vocabulary. Stroke order, proportions, and reference-sheet documentation remain to be transcribed from the artwork.
 
 ## 3. Word formation
 
@@ -277,13 +282,13 @@ A single event may have multiple independently identifiable outcomes. Actual out
 
 ## 10. Lexicon and implementation status
 
-An initial 20-root draft exists, but it is not yet a finalized dictionary. Root spelling must be audited against the 27-character alphabet and phonological rules. Old draft suffixes and examples must also be reconciled with the approved grammar before being treated as canonical.
+An initial 20-root draft exists, but it is not yet a finalized dictionary. Root spelling must be audited against the 28-character alphabet and phonological rules. Old draft suffixes and examples must also be reconciled with the approved grammar before being treated as canonical.
 
 The translator should be data-driven, with separate structured resources for roots, affixes, particles, morphology, and grammar rules. It should identify ambiguity and unresolved constructions rather than invent translations.
 
 ## 11. Open work
 
-- Transfer the exact approved glyph artwork and document stroke order from the complete archive.
+- Transfer the remaining original glyph artwork and document stroke order from the complete archive; the CH expansion sheet is already committed.
 - Finalize syllable and consonant-cluster inventories.
 - Audit and finalize the initial root list and orthography.
 - Define semantic role markers and clause syntax.
