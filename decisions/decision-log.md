@@ -20,9 +20,10 @@ This file records decisions explicitly approved by the user. It is a concise ind
 - Syllable templates approved: Everyday (C)(C)V(C)(C); Formal (C)(C)(C)V(C)(C)(C); each syllable has exactly one vowel sound.
 - Everyday uses a defined core of familiar two-consonant clusters; Formal inherits these and adds selected, deliberately approved three-consonant clusters.
 - Cluster legality is position-specific; onset permission does not automatically permit the same cluster in coda position.
-- Initial Everyday onset candidates approved: BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR. This is a starting inventory, not an exhaustive list.
-- TH, SH, and ZH count as one consonant and may participate in pronounceable clusters; exact combinations remain to be reviewed.
-- Formal three-consonant examples STR, SKR, THR, SPR are illustrative candidates, not a finalized complete inventory.
+- Initial Everyday onset inventory approved: BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR, THR, SHR. This is a starting inventory, not an exhaustive list.
+- THR (TH + R) and SHR (SH + R) are approved Everyday two-consonant onset clusters; TH and SH each count as one consonant.
+- THL, SHL, ZHR, and ZHL are reserved for possible Formal use and testing; they are not approved clusters.
+- Formal three-consonant onset examples STR, SKR, and SPR are illustrative candidates, not a finalized complete inventory.
 - Complete user-supplied glyph archive is authoritative; artwork still needs to be committed.
 
 ## Word formation
