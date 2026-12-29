@@ -57,8 +57,10 @@ Approved cluster policy:
 - THR (TH + R) and SHR (SH + R) are approved Everyday two-consonant onset clusters; TH and SH each count as one consonant.
 - THL (TH + L), SHL (SH + L), and ZHR (ZH + R) are approved Formal-only two-consonant onset clusters, not part of the Everyday inventory. ZHL (ZH + L) is not approved and remains excluded pending any future review.
 - STR, SKR, and SPR are illustrative Formal three-consonant onset candidates, not yet a finalized complete inventory.
+- Initial Everyday coda inventory: LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT. These approved two-consonant syllable-ending clusters form a starting inventory, not an exhaustive list.
+- Coda legality is separate from onset legality; approval of an onset cluster does not automatically permit it in coda position.
 
-The full onset and coda inventories remain under development.
+The Formal coda inventory and additional special coda combinations remain under development.
 
 **Artwork authority:** The user's complete approved glyph archive is the source of truth for glyph shapes. Do not redraw or reinterpret glyphs from memory. Stroke order, proportions, and reference-sheet documentation remain to be transferred from that archive.
 
