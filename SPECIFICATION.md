@@ -69,8 +69,8 @@ Approved cluster policy:
 - STR, SKR, and SPR are illustrative Formal three-consonant onset candidates, not yet a finalized complete inventory.
 - Initial Everyday coda inventory: LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT, NTH, LTH, RTH, STH, MTH, NCH, RCH, LP, RP, RZ. These approved two-consonant syllable-ending clusters form a starting inventory, not an exhaustive list. NTH (N + TH), LTH (L + TH), RTH (R + TH), STH (S + TH), MTH (M + TH), NCH (N + CH), and RCH (R + CH) are explicitly approved; TH and CH each count as one consonant. LP (/lp/), RP (/rp/), and RZ (/rz/) are approved as Everyday two-consonant coda clusters and are therefore available in Formal.
 - TH, SH, ZH, S (/s/), Z (/z/), W (/w/), H (/h/), Y (/j/), J (/dʒ/), V (/v/), F (/f/), B (/b/), P (/p/), D (/d/), T (/t/), M (/m/), N (/n/), L (/l/), G (/g/), K (/k/), NG (/ŋ/), GH (/ɣ/), DH (/ð/), TS (/ts/), and CH (/x/) are approved as single-consonant syllable codas in both Everyday and Formal registers; each is one consonant, not a cluster.
-- LCH (L + CH), SCH (S + CH), and ZHR (ZH + R) are approved as Formal-only two-consonant coda clusters. RCH (R + CH) is an Everyday cluster and is therefore also available in Formal, which inherits Everyday clusters.
-- W, H, Y, J, V, B, D, T, M, N, L, G, K, NG, GH, DH, TS, and CH are approved only as single-consonant codas at this stage; other clusters containing any of them require separate approval.
+- LCH (L + CH), SCH (S + CH), ZHR (ZH + R), and ZHL (ZH + L) are approved as Formal-only two-consonant coda clusters. RCH (R + CH) is an Everyday cluster and is therefore also available in Formal, which inherits Everyday clusters.
+- W, H, Y, J, V, B, D, T, M, N, L, G, K, NG, GH, DH, TS, and CH are approved as single-consonant codas in both registers. ZHL (ZH + L) is an approved Formal-only coda cluster; other clusters containing these consonants require separate approval.
 - Coda legality is separate from onset legality; approval of an onset cluster does not automatically permit it in coda position.
 
 The Formal coda inventory and additional special coda combinations remain under development.
