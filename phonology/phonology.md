@@ -2,7 +2,7 @@
 
 ## Alphabet inventory
 
-Aethryn has 28 approved characters.
+Aethryn has 32 approved characters.
 
 ### Vowels
 
@@ -19,15 +19,19 @@ AE is one Aethryn character and one vowel sound, not a sequence of A + E.
 
 ### Consonants
 
-B, D, F, G, H, J, K, L, M, N, P, R, S, T, V, W, Y, Z, TH, SH, ZH, CH.
+B, D, F, G, GH, H, J, K, L, M, N, NG, P, R, S, T, TS, V, W, Y, Z, DH, TH, SH, ZH, CH.
 
-TH, SH, ZH, and CH are each single Aethryn characters despite their two-letter Latin transliterations.
+TH, SH, ZH, CH, GH, NG, TS, and DH are each single Aethryn characters despite their multi-letter Latin transliterations.
 
 Pronunciation anchors:
 - TH: “th” in think
 - SH: “sh” in ship
 - ZH: “s” in measure
 - CH: voiceless velar fricative /x/, as in Scottish “loch”; distinctly throaty, with no separate soft pronunciation
+- GH: voiced velar fricative /ɣ/, the voiced counterpart to CH /x/
+- NG: voiced velar nasal /ŋ/, as in “sing”
+- TS: voiceless alveolar affricate /ts/, as at the end of “cats”
+- DH: voiced dental fricative /ð/, as in “this”; the voiced counterpart to TH /θ/
 - R: lightly tapped or rolled
 - Other consonants use familiar standard English equivalents unless a later approved specification refines them.
 
@@ -53,7 +57,7 @@ Each syllable contains exactly one vowel sound.
 | Everyday | (C)(C)V(C)(C) |
 | Formal | (C)(C)(C)V(C)(C)(C) |
 
-Here, C represents one consonant and V one vowel sound. TH, SH, ZH, and CH each count as one consonant.
+Here, C represents one consonant and V one vowel sound. TH, SH, ZH, CH, GH, NG, TS, and DH each count as one consonant.
 
 ### Approved consonant-cluster policy
 
@@ -87,7 +91,7 @@ Coda legality is independent of onset legality. Approval of an onset cluster doe
 
 ## Glyph artwork
 
-All 28 glyph designs have been approved by the user. The user-supplied artwork is the source of truth. Do not recreate, substitute, or reinterpret designs from descriptions.
+All 32 glyph designs have been approved by the user. The user-supplied artwork is the source of truth. Do not recreate, substitute, or reinterpret designs from descriptions.
 
 The following documentation remains to be added from the source artwork:
 - Individual glyph image/vector.
@@ -96,4 +100,4 @@ The following documentation remains to be added from the source artwork:
 - Proportions and construction.
 - Handwritten and printed variants, if any.
 
-The original seven-chart artwork archive is supplemented by the separately supplied `Aethryn Consonants_CH.jpg` reference sheet. The CH sheet is committed under `artwork/` and linked from [the artwork README](../artwork/README.md). Its glyph design is authoritative; the chart's sample words are illustrative and are not automatically canonical vocabulary.
+The original seven-chart artwork archive is supplemented by the separately supplied CH, GH, NG, TS, and DH reference sheets. These expansion sheets are committed under `artwork/` and linked from [the artwork README](../artwork/README.md). Their glyph designs are authoritative; chart sample words are illustrative and are not automatically canonical vocabulary.
