@@ -61,8 +61,9 @@ Here, C represents one consonant and V one vowel sound. TH, SH, ZH, CH, GH, NG, 
 
 ### Approved consonant-cluster policy
 
-- Everyday uses a defined core of familiar, pronounceable two-consonant clusters.
-- Formal retains all Everyday clusters and adds selected, deliberately approved three-consonant clusters.
+- Everyday uses a growing core of familiar, pronounceable clusters; its initial inventory is a starting point, not a ceiling.
+- Formal retains all Everyday clusters and adds selected, deliberately approved clusters, including some three-consonant clusters.
+- Cluster proposals are evaluated for naturalness and usefulness in their register. Everyday speech should not be artificially restricted merely to make Formal more complex.
 - Not every theoretically possible consonant combination is permitted; clusters are approved individually.
 - Cluster legality is position-specific. A cluster permitted at the beginning of a syllable is not automatically permitted at the end, or vice versa.
 - The goal is natural, flowing Everyday pronunciation and a more elaborate but still pronounceable Formal register.
@@ -75,9 +76,11 @@ BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR, THR, SHR.
 
 THR (TH + R) and SHR (SH + R) are approved Everyday onset clusters. Because TH and SH each count as one consonant, both are two-consonant clusters.
 
-Other combinations involving TH, SH, and ZH remain subject to individual review. THL (TH + L), SHL (SH + L), and ZHR (ZH + R) are approved Formal-only two-consonant onset clusters; they are not part of the Everyday inventory. ZHL (ZH + L) is approved as a Formal-only two-consonant onset cluster; it is not part of the Everyday inventory.
+Other combinations involving TH, SH, and ZH remain subject to individual review. THL (TH + L), SHL (SH + L), ZHR (ZH + R), and ZHL (ZH + L) are approved Formal-only two-consonant onset clusters; they are not part of the Everyday inventory.
 
-Formal three-consonant onset examples under consideration include STR, SKR, and SPR. These are examples of the intended expansion, not a finalized complete inventory.
+STR (S + T + R) is approved as a Formal-only three-consonant onset cluster. SKR and SPR remain candidates under consideration, not approved clusters. This is not a finalized complete Formal inventory.
+
+The Everyday onset inventory is an initial core rather than a hard limit. Additional clusters may be approved for Everyday when they support natural, flowing ordinary speech; complexity alone is not a reason to reserve a cluster for Formal.
 
 ### Initial Everyday syllable-coda inventory
 
