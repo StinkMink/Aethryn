@@ -78,7 +78,7 @@ THR (TH + R) and SHR (SH + R) are approved Everyday onset clusters. Because TH a
 
 Other combinations involving TH, SH, and ZH remain subject to individual review. THL (TH + L), SHL (SH + L), ZHR (ZH + R), and ZHL (ZH + L) are approved Formal-only two-consonant onset clusters; they are not part of the Everyday inventory.
 
-STR (S + T + R), SKR (S + K + R), SPR (S + P + R), KTR (K + T + R), and PTR (P + T + R) are approved as Formal-only three-consonant onset clusters. This is not a finalized complete Formal inventory.
+STR (S + T + R), SKR (S + K + R), SPR (S + P + R), KTR (K + T + R), PTR (P + T + R), and GTR (G + T + R) are approved as Formal-only three-consonant onset clusters. This is not a finalized complete Formal inventory.
 
 The Everyday onset inventory is an initial core rather than a hard limit. Additional clusters may be approved for Everyday when they support natural, flowing ordinary speech; complexity alone is not a reason to reserve a cluster for Formal.
 
