@@ -59,14 +59,16 @@ Approved syllable templates, with exactly one vowel sound per syllable:
 - Formal: (C)(C)(C)V(C)(C)(C).
 
 Approved cluster policy:
-- Everyday uses a defined core of familiar, pronounceable two-consonant clusters.
-- Formal retains all Everyday clusters and adds selected, deliberately approved three-consonant clusters.
+- Everyday uses a growing core of familiar, pronounceable clusters; its initial inventory is a starting point, not a ceiling.
+- Formal retains all Everyday clusters and adds selected, deliberately approved clusters, including some three-consonant clusters.
+- Cluster proposals are evaluated for naturalness and usefulness in their register. Everyday speech should not be artificially restricted merely to make Formal more complex.
 - Not every possible consonant combination is permitted; clusters are approved individually.
 - Cluster legality is position-specific. An onset cluster is not automatically permitted in coda position, or vice versa.
 - Initial Everyday onset inventory: BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR, THR, SHR. This is a starting inventory, not an exhaustive list.
 - THR (TH + R) and SHR (SH + R) are approved Everyday two-consonant onset clusters; TH and SH each count as one consonant.
-- THL (TH + L), SHL (SH + L), and ZHR (ZH + R) are approved Formal-only two-consonant onset clusters, not part of the Everyday inventory. ZHL (ZH + L) is approved as a Formal-only two-consonant onset cluster, not part of the Everyday inventory.
-- STR, SKR, and SPR are illustrative Formal three-consonant onset candidates, not yet a finalized complete inventory.
+- THL (TH + L), SHL (SH + L), ZHR (ZH + R), and ZHL (ZH + L) are approved Formal-only two-consonant onset clusters, not part of the Everyday inventory.
+- STR (S + T + R) is approved as a Formal-only three-consonant onset cluster. SKR and SPR remain candidates under consideration, not approved clusters. This is not a finalized complete Formal inventory.
+- The Everyday onset inventory is an initial core rather than a hard limit. Additional clusters may be approved for Everyday when they support natural, flowing ordinary speech; complexity alone is not a reason to reserve a cluster for Formal.
 - Initial Everyday coda inventory: LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT, NTH, LTH, RTH, STH, MTH, NCH, RCH, LP, RP, RZ. These approved two-consonant syllable-ending clusters form a starting inventory, not an exhaustive list. NTH (N + TH), LTH (L + TH), RTH (R + TH), STH (S + TH), MTH (M + TH), NCH (N + CH), and RCH (R + CH) are explicitly approved; TH and CH each count as one consonant. LP (/lp/), RP (/rp/), and RZ (/rz/) are approved as Everyday two-consonant coda clusters and are therefore available in Formal.
 - TH, SH, ZH, S (/s/), Z (/z/), W (/w/), H (/h/), Y (/j/), J (/dʒ/), V (/v/), F (/f/), B (/b/), P (/p/), D (/d/), T (/t/), M (/m/), N (/n/), L (/l/), G (/g/), K (/k/), NG (/ŋ/), GH (/ɣ/), DH (/ð/), TS (/ts/), and CH (/x/) are approved as single-consonant syllable codas in both Everyday and Formal registers; each is one consonant, not a cluster.
 - LCH (L + CH), SCH (S + CH), ZHR (ZH + R), and ZHL (ZH + L) are approved as Formal-only two-consonant coda clusters. RCH (R + CH) is an Everyday cluster and is therefore also available in Formal, which inherits Everyday clusters.
@@ -296,7 +298,8 @@ The translator should be data-driven, with separate structured resources for roo
 ## 11. Open work
 
 - Transfer the remaining original glyph artwork and document stroke order from the complete archive; the CH, GH, NG, TS, and DH expansion sheets are already committed.
-- Finalize syllable and consonant-cluster inventories.
+- Continue expanding and refining the Everyday and Formal syllable-onset and coda inventories; the initial Everyday lists are not exhaustive.
+- Develop colloquial speech patterns, including naturally emerging reductions, informal expressions, and slang, after the core phonology and everyday vocabulary are established.
 - Audit and finalize the initial root list and orthography.
 - Define semantic role markers and clause syntax.
 - Design verb/action roots, argument structure, and state/action distinctions.
