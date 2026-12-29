@@ -151,3 +151,4 @@ A decision is added here only after explicit approval. Proposals, examples, and 
 - 2026-12-29: Approved DHTZ (D + H + TZ) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHTZ as a coda.
 
 - 2026-12-29: Approved DHD (D + H + D) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHD as a coda.
+- 2026-12-29: Approved DHDH (D + H + DH) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHDH as a coda.
