@@ -70,7 +70,7 @@ BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR, THR, SHR.
 
 THR (TH + R) and SHR (SH + R) are approved Everyday onset clusters. Because TH and SH each count as one consonant, both are two-consonant clusters.
 
-Other combinations involving TH, SH, and ZH remain subject to individual review. THL (TH + L) and SHL (SH + L) are approved Formal-only two-consonant onset clusters; they are not part of the Everyday inventory. ZHR and ZHL remain reserved for possible Formal use and testing, and are not approved clusters.
+Other combinations involving TH, SH, and ZH remain subject to individual review. THL (TH + L), SHL (SH + L), and ZHR (ZH + R) are approved Formal-only two-consonant onset clusters; they are not part of the Everyday inventory. ZHL (ZH + L) is not approved and remains excluded pending any future review.
 
 Formal three-consonant onset examples under consideration include STR, SKR, and SPR. These are examples of the intended expansion, not a finalized complete inventory.
 
