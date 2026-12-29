@@ -149,3 +149,5 @@ A decision is added here only after explicit approval. Proposals, examples, and 
 
 - 2026-12-29: Approved TZ as a new consonant grapheme representing voiceless alveolar lateral affricate /t͡ɬ/ (the Welsh “ll” sound). TZ counts as one character and one consonant.
 - 2026-12-29: Approved DHTZ (D + H + TZ) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHTZ as a coda.
+
+- 2026-12-29: Approved DHD (D + H + D) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHD as a coda.
