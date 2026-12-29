@@ -11,11 +11,12 @@ This file records decisions explicitly approved by the user. It is a concise ind
 
 ## Alphabet and phonology
 
-- 32 approved glyphs: 6 vowels and 26 consonants.
-- TH, SH, ZH, CH, GH, NG, TS, and DH each count as one character and one consonant.
+- 33 approved glyphs: 6 vowels and 27 consonants.
+- TH, SH, ZH, CH, GH, NG, TS, TZ, and DH each count as one character and one consonant.
 - GH represents voiced velar fricative /ɣ/, the voiced counterpart to CH /x/.
 - NG represents voiced velar nasal /ŋ/, as in “sing.”
 - TS represents voiceless alveolar affricate /ts/.
+- TZ represents voiceless alveolar lateral affricate /t͡ɬ/, the Welsh “ll” sound.
 - DH represents voiced dental fricative /ð/, as in “this,” the voiced counterpart to TH /θ/.
 - The user approved the supplied glyph designs in `artwork/Aethryn Consonants_GH.jpg`, `artwork/Aethryn Consonants_NG.jpg`, `artwork/Aethryn Consonants_TS.jpg`, and `artwork/Aethryn Consonants_DH.jpg`.
 - Approval of these letters does not automatically authorize onset or coda clusters containing them; cluster legality remains position-specific and requires separate approval.
@@ -145,3 +146,6 @@ A decision is added here only after explicit approval. Proposals, examples, and 
 - 2026-12-29: Approved DHY (D + H + Y) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHY as a coda.
 - 2026-12-29: Approved DHTH (D + H + TH) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHTH as a coda.
 - 2026-12-29: Approved DHTS (D + H + TS) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHTS as a coda.
+
+- 2026-12-29: Approved TZ as a new consonant grapheme representing voiceless alveolar lateral affricate /t͡ɬ/ (the Welsh “ll” sound). TZ counts as one character and one consonant.
+- 2026-12-29: Approved DHTZ (D + H + TZ) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHTZ as a coda.
