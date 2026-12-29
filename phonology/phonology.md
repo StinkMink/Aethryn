@@ -80,6 +80,8 @@ The following two-consonant syllable-ending clusters are approved as the initial
 
 LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT.
 
+The single consonants TH, SH, and ZH are also approved as valid Everyday syllable codas. Each is one consonant, not a two-consonant cluster.
+
 Coda legality is independent of onset legality. Approval of an onset cluster does not automatically permit it in coda position. Formal coda clusters and any additional special combinations remain to be reviewed.
 
 ## Glyph artwork
