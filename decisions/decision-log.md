@@ -157,3 +157,4 @@ A decision is added here only after explicit approval. Proposals, examples, and 
 
 - 2026-12-29: Approved DHQ (D + H + Q) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHQ as a coda.
 - 2026-12-29: Approved DHZHR (DH + ZH + R) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHZHR as a coda.
+- 2026-12-29: Approved DHZHL (DH + ZH + L) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHZHL as a coda.
