@@ -85,9 +85,9 @@ The following two-consonant syllable-ending clusters are approved as the initial
 
 LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT, NTH, LTH, RTH, STH, MTH, NCH, RCH.
 
-The single consonants TH, SH, and ZH are also approved as valid Everyday syllable codas. Each is one consonant, not a two-consonant cluster. NTH (N + TH), LTH (L + TH), RTH (R + TH), STH (S + TH), MTH (M + TH), and NCH (N + CH) are approved Everyday two-consonant coda clusters. CH and TH each count as one consonant. LCH (L + CH) and SCH (S + CH) are approved as Formal-only two-consonant coda clusters. RCH (R + CH) is approved as an Everyday two-consonant coda cluster; as with other Everyday clusters, it is also available in Formal.
+The single consonants TH, SH, and ZH are approved as valid Everyday syllable codas. NG (/ŋ/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Each is one consonant, not a two-consonant cluster. NTH (N + TH), LTH (L + TH), RTH (R + TH), STH (S + TH), MTH (M + TH), and NCH (N + CH) are approved Everyday two-consonant coda clusters. CH and TH each count as one consonant. LCH (L + CH) and SCH (S + CH) are approved as Formal-only two-consonant coda clusters. RCH (R + CH) is approved as an Everyday two-consonant coda cluster; as with other Everyday clusters, it is also available in Formal.
 
-Coda legality is independent of onset legality. Approval of an onset cluster does not automatically permit it in coda position. Other Formal coda clusters and additional special combinations remain to be reviewed.
+NG is approved only as a single-consonant coda at this stage; NG-containing coda clusters require separate approval. Coda legality is independent of onset legality. Approval of an onset cluster does not automatically permit it in coda position. Other Formal coda clusters and additional special combinations remain to be reviewed.
 
 ## Glyph artwork
 
