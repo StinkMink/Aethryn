@@ -20,3 +20,10 @@ All notable specification and documentation changes are recorded here.
 - Inspected the supplied `Aethryn Full.zip` and confirmed it contains seven JPEG charts covering all 27 approved glyphs.
 - Added `artwork/README.md` with the archive inventory and transfer status.
 - Updated phonology documentation to identify the supplied artwork as the visual authority and clarify that the binary assets are not yet committed.
+
+
+## 2026-12-28 — Phonotactics and repository status reconciliation
+
+- Expanded the approved Formal-only three-consonant onset inventory through FTR; DTR, BTR, and FTR retain open Everyday eligibility for later review.
+- Confirmed the alphabet has 32 approved characters (6 vowels and 26 consonants).
+- Reconciled repository status notes: all seven original reference charts and five expansion sheets are committed under `artwork/`; remaining artwork work is documentation transcription, not asset transfer.
