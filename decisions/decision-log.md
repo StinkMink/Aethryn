@@ -39,6 +39,7 @@ This file records decisions explicitly approved by the user. It is a concise ind
 - V (/v/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing V require separate approval.
 - F (/f/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing F require separate approval.
 - B (/b/) and P (/p/), D (/d/) and T (/t/), M (/m/), N (/n/), L (/l/), R (/r/), G (/g/) and K (/k/), NG (/ŋ/), GH (/ɣ/), DH (/ð/), TS (/ts/), and CH (/x/) are approved as single-consonant syllable codas in both Everyday and Formal registers. Clusters containing any of them require separate approval.
+- Z (/z/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing Z require separate approval.
 - Coda legality is separate from onset legality; onset approval does not automatically permit the same cluster in coda position. Formal coda clusters and additional special coda combinations remain unresolved.
 - User-supplied glyph artwork is authoritative. The CH expansion sheet `artwork/Aethryn Consonants_CH.jpg` is committed; the original seven-chart archive's transfer status remains documented in the artwork README.
 
