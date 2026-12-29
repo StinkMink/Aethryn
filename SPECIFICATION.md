@@ -42,7 +42,22 @@ Approved phonological principles:
 - Default stress is on the first syllable unless a marked exception is established.
 - R is lightly tapped or rolled; TH, SH, and ZH have the values represented by “think,” “ship,” and “measure.”
 
-The user selected a blend of moderate and complex phonology: Everyday favors flowing, simpler syllable patterns; Formal permits more elaborate clusters, selectively up to three consonants. Exact permitted cluster inventories remain unresolved.
+The user selected a blend of moderate and complex phonology: Everyday favors flowing, simpler syllable patterns; Formal permits more elaborate clusters, selectively up to three consonants.
+
+Approved syllable templates, with exactly one vowel sound per syllable:
+- Everyday: (C)(C)V(C)(C).
+- Formal: (C)(C)(C)V(C)(C)(C).
+
+Approved cluster policy:
+- Everyday uses a defined core of familiar, pronounceable two-consonant clusters.
+- Formal retains all Everyday clusters and adds selected, deliberately approved three-consonant clusters.
+- Not every possible consonant combination is permitted; clusters are approved individually.
+- Cluster legality is position-specific. An onset cluster is not automatically permitted in coda position, or vice versa.
+- Initial Everyday onset candidates: BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR. This is a starting inventory, not an exhaustive list.
+- TH, SH, and ZH each count as one consonant and may participate in clusters where the result is comfortable to pronounce; exact combinations remain under review.
+- STR, SKR, THR, and SPR are illustrative Formal three-consonant onset candidates, not yet a finalized complete inventory.
+
+The full onset and coda inventories remain under development.
 
 **Artwork authority:** The user's complete approved glyph archive is the source of truth for glyph shapes. Do not redraw or reinterpret glyphs from memory. Stroke order, proportions, and reference-sheet documentation remain to be transferred from that archive.
 
