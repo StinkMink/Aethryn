@@ -1,0 +1,97 @@
+# Aethryn Decision Log
+
+This file records decisions explicitly approved by the user. It is a concise index; the detailed rules live in the canonical specification and subject documents.
+
+## Language and register
+
+- Hybrid natural/conceptual language design.
+- Everyday and Formal registers share alphabet, core vocabulary, and underlying grammar.
+- Everyday favors context and SVO; Formal permits flexible order with explicit semantic-role markers.
+- Everyday is not a separate language or simplified phonology-only variant.
+
+## Alphabet and phonology
+
+- 27 approved glyphs: 6 vowels and 21 consonants.
+- TH, SH, ZH each count as one character and one consonant.
+- AE is /eɪ/ as in “day.”
+- Adjacent ordinary vowels remain separate sounds; no automatic diphthongs.
+- Default stress is first syllable.
+- Moderate + Complex register-sensitive phonology selected.
+- Complete user-supplied glyph archive is authoritative; artwork still needs to be committed.
+
+## Word formation
+
+- Roots represent fundamental concepts.
+- Direct joining is the default compounding method; preserve root spelling.
+- Root order is meaningful; first root establishes primary focus.
+- Prefixes attach directly without hyphens.
+- Everyday compounds generally favor 2–3 roots; Formal has no fixed maximum if intelligible and pronounceable.
+
+## Negation and opposition
+
+- Concept negation: `Ul-`, `Nul-`, `Zha-`, `Kae-` with distinct meanings.
+- Statement-level negation: standalone `ozh`, immediately before the proposition/clause.
+- Opposition: `Dra-` (opposition), `Vra-` (reversal), `Thra-` (incompatibility).
+- `Thra-` counterpart construction uses standalone particle `aeth`, pronounced /eɪθ/: `Thra-[primary] aeth [counterpart]`.
+- Symmetrical incompatibility is default; directional incompatibility needs a future marker.
+
+## Possibility and modality
+
+- `Sha-` marks inherent or developing potential; `Shae` remains independent possibility/potential root.
+- General possibility, probability, and uncertainty are separate concepts.
+- Probability uses one general marker plus degree modifiers.
+- Impossibility types: absolute, conditional, practical; enduring/changeable are qualifications, not extra types.
+- Capability, permission, obligation, and prohibition are distinct.
+- Desire, intention, plan, and wish are distinct.
+
+## Epistemic concepts and information source
+
+- Belief, knowledge, assumption, expectation, and recognition are distinct.
+- Direct experience, direct observation, reported information, and inference are distinct sources.
+- Information source is independent of confidence/certainty.
+
+## Core grammar
+
+- Everyday default SVO; Formal flexible order using explicit semantic-role markers.
+- Nouns: singular, plural, collective; singular unmarked.
+- No grammatical gender or mandatory animate/inanimate class.
+- Articles optional; specificity may be marked when useful.
+- Hybrid possession/association; Formal distinguishes ownership, belonging, personal relationship, temporary assignment, origin, affiliation.
+- Ownership, authority, control, and access are distinct.
+- Pronouns use first, second, third person; inclusive/exclusive first-person plural is supported.
+- Second person distinguishes singular, plural-individual, and collective.
+- Third person has no mandatory gender or animate/inanimate distinction.
+- Demonstratives: near, distant, contextual; attributive and standalone uses.
+
+## Temporal grammar
+
+- Hybrid contextual/explicit time system.
+- Tense: past, present, future.
+- Aspect: simple, progressive, completed, habitual.
+- Temporal relation: before, after, during, simultaneous.
+- Duration: momentary, brief, extended, indefinite.
+- Frequency: once, occasional, frequent, constant.
+- Boundaries: beginning, ending, resumption, termination.
+- Precision: exact, approximate, relative, unspecified.
+- Formal temporal block order: tense → aspect → relationship → boundaries → duration → frequency → precision → proposition.
+- Temporal blocks apply to whole proposition by default; event-specific blocks may target individual events.
+- Nested temporal inheritance is context-sensitive and recursive.
+- Priority: explicit local reference → explicit relation → established context → inherited reference → unspecified.
+- Paired-event, chained, shared-event, and explicit event-reference constructions are supported.
+- Event references persist throughout discourse; sequential ID series are independent by category.
+- Event groups may be nested, overlapping, dynamic, and partially referenced.
+
+## Event and group systems
+
+- Group membership states: current, historical, intended.
+- Intended membership: confirmed, tentative, proposed.
+- Membership changes: immediate, event-triggered, time-triggered, condition-triggered.
+- Reversible membership and independently identified membership periods.
+- Group deactivation/reactivation and permanent dissolution are distinct.
+- Pending conflicts remain unresolved until explicitly resolved.
+- Event lifecycle distinguishes intended, active, paused, ended, cancelled, aborted; failure is an outcome, not a lifecycle status.
+- Outcomes can be multiple, revised, disputed, actual or assessed, unknown, undetermined, unassessed, intended or unintended.
+
+## Status policy
+
+A decision is added here only after explicit approval. Proposals, examples, and draft roots remain provisional unless explicitly promoted. Exact grammatical forms can remain unresolved even when their semantic distinctions are approved.
