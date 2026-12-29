@@ -11,8 +11,14 @@ This file records decisions explicitly approved by the user. It is a concise ind
 
 ## Alphabet and phonology
 
-- 28 approved glyphs: 6 vowels and 22 consonants.
-- TH, SH, ZH, and CH each count as one character and one consonant.
+- 32 approved glyphs: 6 vowels and 26 consonants.
+- TH, SH, ZH, CH, GH, NG, TS, and DH each count as one character and one consonant.
+- GH represents voiced velar fricative /ɣ/, the voiced counterpart to CH /x/.
+- NG represents voiced velar nasal /ŋ/, as in “sing.”
+- TS represents voiceless alveolar affricate /ts/.
+- DH represents voiced dental fricative /ð/, as in “this,” the voiced counterpart to TH /θ/.
+- The user approved the supplied glyph designs in `artwork/Aethryn Consonants_GH.jpg`, `artwork/Aethryn Consonants_NG.jpg`, `artwork/Aethryn Consonants_TS.jpg`, and `artwork/Aethryn Consonants_DH.jpg`.
+- Approval of these letters does not automatically authorize onset or coda clusters containing them; cluster legality remains position-specific and requires separate approval.
 - CH represents the distinctly throaty voiceless velar fricative /x/, as in Scottish “loch”; it has no separate soft pronunciation.
 - CH is available in both Everyday and Formal registers; its dedicated glyph is documented in `artwork/Aethryn Consonants_CH.jpg`.
 - CH onset and coda combinations require separate approval; the letter's approval does not automatically authorize any cluster containing it.
