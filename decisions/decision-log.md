@@ -154,3 +154,5 @@ A decision is added here only after explicit approval. Proposals, examples, and 
 - 2026-12-29: Approved DHDH (D + H + DH) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHDH as a coda.
 
 - 2026-12-29: Approved Q as a new Aethryn consonant character representing the voiceless uvular stop /q/. Q is one character and one consonant, distinct from K /k/. This alphabet approval does not automatically authorize Q-containing consonant clusters or Q as a syllable coda; those remain subject to the existing position-specific phonotactic approval process.
+
+- 2026-12-29: Approved DHQ (D + H + Q) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHQ as a coda.
