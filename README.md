@@ -41,7 +41,7 @@ The absence of a written marker or word form does not mean the underlying concep
 
 ## Current scope
 
-The repository begins with a consolidated record of decisions available at the time of initialization. The alphabet has 27 approved glyphs, but the source artwork and exact glyph construction details still need to be added from the user's complete reference archive. Most grammatical marker spellings and much of the lexicon remain unfinished.
+The repository begins with a consolidated record of decisions available at the time of initialization. The alphabet has 32 approved glyphs (6 vowels and 26 consonants), and the original reference charts plus the five expansion sheets are committed under `artwork/`. Transcription of glyph construction details remains unfinished. Most grammatical marker spellings and much of the lexicon remain unfinished.
 
 ## Contribution and revision policy
 
