@@ -43,12 +43,36 @@ Pronunciation anchors:
 
 The user selected a mixture of Moderate and Complex phonology.
 
-- Everyday speech favors flowing pronunciation and simpler/moderate consonant clusters.
-- Formal speech permits more elaborate clusters, selectively up to three consonants, with deliberate articulation.
-- TH, SH, and ZH each count as one consonant in either register.
-- Both registers use the same alphabet.
+### Approved syllable templates
 
-The exact allowed cluster inventory, syllable templates, and any register-specific reduction or contraction rules remain unresolved.
+Each syllable contains exactly one vowel sound.
+
+| Register | General syllable pattern |
+|---|---|
+| Everyday | (C)(C)V(C)(C) |
+| Formal | (C)(C)(C)V(C)(C)(C) |
+
+Here, C represents one consonant and V one vowel sound. TH, SH, and ZH each count as one consonant.
+
+### Approved consonant-cluster policy
+
+- Everyday uses a defined core of familiar, pronounceable two-consonant clusters.
+- Formal retains all Everyday clusters and adds selected, deliberately approved three-consonant clusters.
+- Not every theoretically possible consonant combination is permitted; clusters are approved individually.
+- Cluster legality is position-specific. A cluster permitted at the beginning of a syllable is not automatically permitted at the end, or vice versa.
+- The goal is natural, flowing Everyday pronunciation and a more elaborate but still pronounceable Formal register.
+
+### Initial Everyday syllable-onset candidates
+
+The following two-consonant opening clusters are approved as the initial candidate inventory, not as an exhaustive list:
+
+BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR.
+
+TH, SH, and ZH are single consonants and may participate in clusters where the resulting combination is comfortable to pronounce. Their specific combinations, along with the full onset inventory, still require deliberate review.
+
+Formal three-consonant onset examples under consideration include STR, SKR, THR, and SPR. These are examples of the intended expansion, not yet a finalized complete inventory.
+
+Coda (syllable-ending) clusters have a separate inventory that remains to be developed.
 
 ## Glyph artwork
 
