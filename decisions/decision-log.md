@@ -38,7 +38,8 @@ This file records decisions explicitly approved by the user. It is a concise ind
 - S (/s/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Existing approved S-containing coda clusters remain valid; other S-containing clusters require separate approval.
 - V (/v/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing V require separate approval.
 - F (/f/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing F require separate approval.
-- B (/b/) and P (/p/), D (/d/) and T (/t/), M (/m/), N (/n/), L (/l/), R (/r/), G (/g/) and K (/k/), NG (/ŋ/), GH (/ɣ/), DH (/ð/), TS (/ts/), and CH (/x/) are approved as single-consonant syllable codas in both Everyday and Formal registers. Clusters containing any of them require separate approval.
+- B (/b/) and P (/p/), D (/d/) and T (/t/), M (/m/), N (/n/), L (/l/), R (/r/), G (/g/) and K (/k/), NG (/ŋ/), DH (/ð/), TS (/ts/), and CH (/x/) are approved as single-consonant syllable codas in both Everyday and Formal registers. Clusters containing any of them require separate approval.
+- GH (/ɣ/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing GH require separate approval.
 - Z (/z/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing Z require separate approval.
 - W (/w/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing W require separate approval.
 - H (/h/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing H require separate approval.
