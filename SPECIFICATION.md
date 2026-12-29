@@ -18,12 +18,12 @@ The registers are not separate dialects and do not use different alphabets.
 
 ## 2. Alphabet and phonology
 
-The alphabet contains 33 approved characters:
+The alphabet contains 34 approved characters:
 
 - Vowels (6): A, E, I, O, U, AE.
-- Consonants (27): B, D, F, G, GH, H, J, K, L, M, N, NG, P, R, S, T, TS, TZ, V, W, Y, Z, DH, TH, SH, ZH, CH.
+- Consonants (28): B, D, F, G, GH, H, J, K, L, M, N, NG, P, Q, R, S, T, TS, TZ, V, W, Y, Z, DH, TH, SH, ZH, CH.
 
-TH, SH, ZH, CH, GH, NG, TS, TZ, and DH are each one Aethryn letter and one consonant, even though their Latin transliterations use multiple letters.
+TH, SH, ZH, CH, GH, NG, TS, TZ, and DH are each one Aethryn letter and one consonant, even though their Latin transliterations use multiple letters. Q is also one Aethryn letter and one consonant.
 
 - CH represents the distinctly throaty voiceless velar fricative /x/, as in Scottish “loch.”
 - GH represents voiced velar fricative /ɣ/, the voiced counterpart to CH /x/.
@@ -31,6 +31,7 @@ TH, SH, ZH, CH, GH, NG, TS, TZ, and DH are each one Aethryn letter and one conso
 - TS represents voiceless alveolar affricate /ts/.
 - TZ represents voiceless alveolar lateral affricate /t͡ɬ/, the Welsh “ll” sound.
 - DH represents voiced dental fricative /ð/, as in “this,” the voiced counterpart to TH /θ/.
+- Q represents the voiceless uvular stop /q/, articulated with the back of the tongue against the uvula; it is distinct from K /k/.
 - The dedicated GH, NG, TS, and DH glyph designs are authoritative in their respective artwork sheets under `artwork/`.
 - CH has no separate soft pronunciation and is available in both Everyday and Formal registers.
 - The dedicated CH glyph is shown in `artwork/Aethryn Consonants_CH.jpg`; that artwork is the visual authority for its shape.
