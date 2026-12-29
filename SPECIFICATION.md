@@ -1,0 +1,278 @@
+# Aethryn — Canonical Specification
+
+**Status:** Living specification  
+**Scope:** Consolidated approved design decisions; exact forms remain unresolved where noted.
+
+## 1. Language architecture
+
+Aethryn combines natural conversational usability with a precise conceptual grammar. Its design uses meaningful roots, productive word formation, relational constructions, and grammatical markers.
+
+Two registers share one underlying language:
+
+| Register | Character |
+|---|---|
+| Everyday | Conversational, context-sensitive, usually SVO, with optional explicit marking when needed. |
+| Formal | More precise and structurally explicit; permits flexible word order supported by grammatical role markers and explicit temporal/discourse constructions. |
+
+The registers are not separate dialects and do not use different alphabets.
+
+## 2. Alphabet and phonology
+
+The alphabet contains 27 approved characters:
+
+- Vowels (6): A, E, I, O, U, AE.
+- Consonants (21): B, D, F, G, H, J, K, L, M, N, P, R, S, T, V, W, Y, Z, TH, SH, ZH.
+
+TH, SH, and ZH are each one Aethryn letter and one consonant, even though their Latin transliterations use two letters.
+
+Vowel values:
+- A as in “father”
+- E as in “bed”
+- I as in “machine”
+- O as in “more”
+- U as in “rule”
+- AE = /eɪ/, as in “day” (finalized)
+
+Approved phonological principles:
+- Each vowel has its own sound.
+- AE is one character and one vowel sound.
+- Adjacent ordinary vowels are pronounced separately; no automatic diphthongs.
+- Adjacent ordinary vowels normally form separate syllable nuclei.
+- No automatic vowel-length change from doubled vowels; length is lexical unless a future rule says otherwise.
+- Default stress is on the first syllable unless a marked exception is established.
+- R is lightly tapped or rolled; TH, SH, and ZH have the values represented by “think,” “ship,” and “measure.”
+
+The user selected a blend of moderate and complex phonology: Everyday favors flowing, simpler syllable patterns; Formal permits more elaborate clusters, selectively up to three consonants. Exact permitted cluster inventories remain unresolved.
+
+**Artwork authority:** The user's complete approved glyph archive is the source of truth for glyph shapes. Do not redraw or reinterpret glyphs from memory. Stroke order, proportions, and reference-sheet documentation remain to be transferred from that archive.
+
+## 3. Word formation
+
+- Roots represent fundamental concepts rather than only object labels.
+- Roots can combine to form more specialized meanings.
+- Compounds are formed by directly joining roots, preserving their spelling.
+- Root order matters: the first root establishes the primary conceptual focus; later roots refine it.
+- Everyday compounds generally favor two or three roots; longer compounds are possible but uncommon.
+- Formal compounds have no fixed maximum if they remain understandable and pronounceable.
+- Prefixes attach directly to roots or compounds without a hyphen in standard writing.
+- Prefixes, suffixes, and compounds are separate but compatible word-formation mechanisms.
+
+Compound semantic interpretation rules are still being refined. Existing sample compounds are illustrative, not a complete productive dictionary.
+
+## 4. Negation and opposition
+
+### Concept-level negation prefixes
+
+| Prefix | Approved meaning |
+|---|---|
+| `Ul-` | General negation: not, non-, or without, as context requires. |
+| `Nul-` | Explicit absence, non-presence, or lack. |
+| `Zha-` | Intentional denial or rejection by an identifiable agent or perspective; not objective falsity. |
+| `Kae-` | Inability or incapacity of an entity; not automatically event impossibility. |
+
+These prefixes attach directly to roots or compounds. Everyday defaults to `Ul-`; specialized forms are available in both registers and more frequent in Formal.
+
+Negation, absence, denial, inability, opposition, reversal, and incompatibility are distinct. Stacking prefixes is not generally allowed without future rules. Double negation is logical and does not automatically cancel.
+
+### Proposition-level negation
+
+- `ozh` is an approved standalone particle, pronounced /oʒ/.
+- It appears immediately before the proposition or clause it negates.
+- Its default scope is that clause.
+- It can coexist with concept-level negation; the scopes remain distinct.
+- It does not automatically form prohibitive commands, and it does not prove the opposite proposition.
+
+### Opposition prefixes
+
+| Prefix | Approved meaning |
+|---|---|
+| `Dra-` | Contrary force, quality, concept, or intention; does not necessarily imply hostility or exact antonymy. |
+| `Vra-` | Reversal, inversion, or redirection of a concept capable of reversal. |
+| `Thra-` | Incompatibility or mutual exclusion under relevant circumstances; not universal impossibility. |
+
+`Thra-` requires a counterpart concept. The approved standalone relational particle is **`aeth`**, pronounced /eɪθ/, in the construction:
+
+`Thra-[primary concept] aeth [counterpart]`
+
+The incompatibility is symmetrical by default. Directional incompatibility requires a future marker. Everyday may omit an obvious counterpart; Formal identifies it explicitly.
+
+## 5. Possibility, modality, and mental states
+
+### Possibility and impossibility
+
+- `Sha-` marks inherent or developing potential: capacity or possibility for something to develop, become, or produce something.
+- `Shae` remains the independent root for possibility/potential.
+- General possibility is a proposition-level concept: an event or condition can occur under relevant circumstances. Its particle form is unresolved.
+- Probability uses one general marker with degree modifiers; exact forms and degree system are unresolved.
+- Uncertainty uses one general marker in Everyday, with more precise Formal constructions. It is distinct from probability and confidence.
+- Impossibility has three approved types:
+  1. Absolute: cannot occur within the stated logical framework under any conceivable circumstances.
+  2. Conditional: cannot occur under specified circumstances but could under different conditions.
+  3. Practical: theoretically possible but beyond available means or capabilities.
+- Enduring versus changeable impossibility is a qualification, not an additional type.
+- `Kae-` describes an entity's incapacity, not the impossibility of an event.
+
+### Capability and deontic status
+
+Aethryn distinguishes:
+1. Capability: an entity can perform an action.
+2. Permission: an entity is authorized to perform an action.
+3. Obligation: an entity is required to perform an action.
+4. Prohibition: an entity is forbidden from performing an action.
+
+Capability does not imply permission; permission does not imply capability; obligation does not guarantee compliance; prohibition does not imply physical inability. Exact grammatical forms remain unresolved.
+
+### Desire and volition
+
+Aethryn distinguishes:
+1. Desire: wanting something to happen.
+2. Intention: personally committing to an action or outcome.
+3. Plan: an organized intended course of action.
+4. Wish: wanting something without necessarily intending or expecting it to happen.
+
+These are separate mental states. They are not interchangeable with probability, capability, or expectation. The existing `Vael` root is a draft root for intention/purpose; its final lexical scope requires review.
+
+### Epistemic concepts
+
+Aethryn distinguishes:
+1. Belief: accepting something as true without necessarily having sufficient evidence.
+2. Knowledge: accepting something as true with adequate grounds.
+3. Assumption: temporarily treating something as true for reasoning or discussion.
+4. Expectation: believing something is likely to happen or be true in the future.
+5. Recognition: identifying something as familiar or previously encountered.
+
+Expectation is not intention: expectation concerns what someone thinks will happen; intention concerns what someone commits to doing.
+
+### Information source
+
+Aethryn distinguishes:
+1. Direct experience: information personally experienced.
+2. Direct observation: information witnessed or perceived externally.
+3. Reported information: information received from another source.
+4. Inference: information concluded through reasoning from available evidence.
+
+Information source is independent of confidence or certainty. A speaker may be confident in a report or uncertain about a direct observation.
+
+Exact markers, roots, and syntax for these conceptual systems are not yet selected.
+
+## 6. Core sentence and noun grammar
+
+- Everyday defaults to Subject–Verb–Object (SVO).
+- Formal permits more flexible word order through explicit grammatical markers identifying semantic roles.
+- Word movement does not change underlying semantic relationships when role markers are present.
+- Common concrete things may have dedicated roots; abstract, complex, specialized, and unfamiliar concepts may be built from fundamental roots.
+- Nouns support singular, plural, and collective number.
+- Singular is unmarked by default.
+- Plural and collective marking use suffixes in both registers; actual suffix forms remain unresolved.
+- There is no grammatical gender and no mandatory animate/inanimate classification.
+- Optional markers may express personhood, life, material nature, and other relevant characteristics.
+- Articles are not mandatory. Optional markers may distinguish specific, indefinite, and general reference.
+- Possession/association uses a hybrid system. Everyday may use a general standalone relational particle; Formal can distinguish ownership, belonging, personal relationship, temporary assignment, origin, and affiliation.
+- Ownership, authority, control, and access are four distinct relationships; none automatically implies another.
+
+## 7. Pronouns and demonstratives
+
+- Dedicated short pronoun roots are planned for common conversation.
+- Pronouns follow the noun number system and have no grammatical gender.
+- Three foundational persons: first (speaker), second (listener), third (outside the speaker–listener relationship).
+- First-person plural can distinguish inclusive (includes listener) and exclusive (excludes listener).
+- Second person distinguishes singular listener, plural listeners as individuals, and collective listeners treated as a unified group.
+- Third person does not require animate/inanimate or gender distinctions.
+- Optional semantic distinctions include personhood, life, material nature, and relevant characteristics.
+- Indefinite reference may distinguish someone, something, and an unknown entity without creating mandatory separate pronoun classes.
+- Demonstratives distinguish near (speaker-proximal), distant, and contextual (identified by shared attention/discourse rather than physical distance).
+- Demonstratives can function before nouns and as standalone pronouns.
+- Exact forms and agreement rules remain unresolved.
+
+## 8. Time and temporal grammar
+
+Aethryn uses a hybrid time system: Everyday can rely on context and temporal expressions; Formal can mark temporal distinctions explicitly when precision matters.
+
+Seven temporal dimensions are approved:
+- Tense: past, present, future.
+- Aspect: simple, progressive, completed, habitual.
+- Temporal relationship: before, after, during, simultaneous.
+- Duration: momentary, brief, extended, indefinite.
+- Frequency: once, occasional, frequent, constant.
+- Temporal boundaries: beginning, ending, resumption, termination.
+- Temporal precision: exact, approximate, relative, unspecified.
+
+Tense and aspect are separate dimensions. Simple aspect is unmarked by default. Frequency is distinct from habitual aspect. Ending does not necessarily mean permanent termination; resumption is distinct from continuation of an event not formally ended.
+
+Formal temporal markers are standalone particles in a pre-proposition block. Canonical order:
+1. Tense
+2. Aspect
+3. Temporal relationship
+4. Temporal boundaries
+5. Duration
+6. Frequency
+7. Temporal precision
+8. Proposition
+
+Markers are optional when unnecessary; omitted dimensions do not change the relative order of those present. A temporal block applies to the whole proposition by default. Additional blocks may target individual events when needed.
+
+Nested propositions may have their own temporal blocks. Context-sensitive inheritance is approved: a nested proposition normally inherits the relevant reference from its parent, unless explicit local timing or established context supplies another reference. Inheritance is recursive and does not silently alter unrelated propositions.
+
+Temporal priority:
+1. Explicit local temporal reference.
+2. Explicit temporal relationship governing the relevant events.
+3. Established contextual reference.
+4. Inherited reference.
+5. If no reliable reference exists, timing remains unspecified.
+
+An explicit temporal relationship does not automatically change the tense of either event.
+
+Temporal relationships use paired-event constructions conceptually shaped as `RELATION [Event A] [Event B]`. Chained relations are allowed: `BEFORE [A] [B] [C]` means A before B and B before C. Events can participate in multiple relations and may be referenced without creating duplicate occurrences.
+
+Actual marker forms and the exact syntax for event arguments remain unresolved.
+
+## 9. Discourse references and event structures
+
+Formal Aethryn supports explicit references to events, event groups, and membership periods. Everyday may rely on context.
+
+- Each reference category has an independent sequential identifier series within a discourse.
+- IDs are assigned automatically when entities are introduced.
+- IDs remain attached to their original entities and are never silently reassigned.
+- References are shared across discourse participants.
+- Discourse references persist until discourse/context ends; explicit continuation preserves them.
+- Participants may join or leave without resetting reference sequences.
+- Selected references may be handed over to new participants without recreating entities.
+- Reference access has three levels: group awareness, member awareness, and full reference access.
+- Access may be selectively granted, withdrawn, restored, time-limited, or conditional.
+- Delegation is bounded by the delegator's authority; onward delegation is prohibited unless explicitly authorized.
+- Authorization scopes include individual, category, and discourse scope.
+- More specific authorizations normally take precedence over broader ones; applicable explicit restrictions and the most restrictive valid access level govern by default.
+- Nested groups inherit applicable restrictions recursively. Circular group containment is prohibited.
+
+Event groups may be dynamic, nested, and overlapping. Members can be added or removed without changing event identity or automatically rewriting existing temporal relationships. Current, historical, and intended membership are distinct. Intended membership can be confirmed, tentative, or proposed.
+
+Membership changes can activate immediately, upon an event, at a time, or when a condition is satisfied. Pending changes do not alter current membership until activated. Conflicting pending changes require explicit resolution.
+
+Membership can be reversible. Each distinct membership period has its own reference. Overlapping periods for the same event and group are allowed only when they represent genuinely distinct relationships, not accidental duplicates.
+
+Group deactivation suspends active operation without ending membership periods. Reactivation restores unaffected active relationships; unresolved conflicting changes remain pending. Partial and independent nested-group reactivation are allowed. Dissolution is permanent for that group identity; nested groups survive, and a recreated group receives a new identity.
+
+Events retain identity after ending. Paused events can continue under the same identity if not formally ended. A formally ended event cannot resume as the same active event. Cancellation occurs before an event begins; abortion stops an active event prematurely; failure is an outcome, not a lifecycle status.
+
+A single event may have multiple independently identifiable outcomes. Actual outcomes and participants' assessed outcomes are distinct. Assessments can be revised while historical assessments remain accessible; participants may disagree without creating multiple event identities. Outcomes may be unknown, undetermined, or unassessed; these are not failures. Unintended outcomes are also supported.
+
+## 10. Lexicon and implementation status
+
+An initial 20-root draft exists, but it is not yet a finalized dictionary. Root spelling must be audited against the 27-character alphabet and phonological rules. Old draft suffixes and examples must also be reconciled with the approved grammar before being treated as canonical.
+
+The translator should be data-driven, with separate structured resources for roots, affixes, particles, morphology, and grammar rules. It should identify ambiguity and unresolved constructions rather than invent translations.
+
+## 11. Open work
+
+- Transfer the exact approved glyph artwork and document stroke order from the complete archive.
+- Finalize syllable and consonant-cluster inventories.
+- Audit and finalize the initial root list and orthography.
+- Define semantic role markers and clause syntax.
+- Design verb/action roots, argument structure, and state/action distinctions.
+- Define adjective/descriptive and adverbial constructions.
+- Select actual forms and placement for number, specificity, possession, pronouns, demonstratives, modality, epistemic source, and temporal markers.
+- Define question, command, conditional, and coordination structures.
+- Build an Everyday working vocabulary and test corpus.
+- Implement a data-driven translator and expand it as rules are approved.
+
+This document records the current approved architecture. It does not imply that unresolved forms or syntax have already been chosen.
