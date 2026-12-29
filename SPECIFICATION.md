@@ -735,3 +735,6 @@ At the time of this review, QK and QG were held as unapproved onsets pending sep
 
 
 - QTS (Q + TS), QTZ (Q + TZ), and QJ (Q + J) are approved as two-consonant syllable onsets in both Everyday and Formal registers. Their affricate second elements retain clear closures and releases after Q's uvular release. These approvals apply only to onset position; coda permissions remain unchanged.
+
+
+- Current Q-initial onset audit: QTS, QTZ, and QJ are Everyday + Formal. QNG, QCH, QGH, QP, QB, QT, QD, QH, and QG remain Formal-only for articulatory and perceptual reasons; QK remains unapproved as an onset. Formal-only is not a permanent exclusion, and coda permissions are independent.
