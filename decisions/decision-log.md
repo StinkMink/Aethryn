@@ -34,8 +34,8 @@ This file records decisions explicitly approved by the user. It is a concise ind
 - THL (TH + L), SHL (SH + L), and ZHR (ZH + R) are approved Formal-only two-consonant onset clusters, not part of the Everyday inventory. ZHL (ZH + L) is not approved and remains excluded pending any future review.
 - Formal three-consonant onset examples STR, SKR, and SPR are illustrative candidates, not a finalized complete inventory.
 - Initial Everyday coda inventory approved: LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT, NTH, LTH, RTH, STH, MTH, NCH, RCH. NCH (N + CH) and RCH (R + CH) are Everyday two-consonant coda clusters. LCH (L + CH) and SCH (S + CH) are approved as Formal-only two-consonant coda clusters. CH counts as one consonant. These are two-consonant syllable-ending clusters and the list is an initial inventory, not exhaustive. NTH (N + TH), LTH (L + TH), RTH (R + TH), STH (S + TH), and MTH (M + TH) are explicitly approved; TH counts as one consonant.
-- TH, SH, and ZH are approved as single-consonant Everyday syllable codas; each is one consonant, not a cluster.
-- NG (/ŋ/) and GH (/ɣ/) are approved as single-consonant syllable codas in both Everyday and Formal registers. Clusters containing either require separate approval.
+- TH, SH, ZH, and DH are approved as single-consonant Everyday syllable codas; each is one consonant, not a cluster.
+- NG (/ŋ/), GH (/ɣ/), and DH (/ð/) are approved as single-consonant syllable codas in both Everyday and Formal registers. Clusters containing any of them require separate approval.
 - Coda legality is separate from onset legality; onset approval does not automatically permit the same cluster in coda position. Formal coda clusters and additional special coda combinations remain unresolved.
 - User-supplied glyph artwork is authoritative. The CH expansion sheet `artwork/Aethryn Consonants_CH.jpg` is committed; the original seven-chart archive's transfer status remains documented in the artwork README.
 
