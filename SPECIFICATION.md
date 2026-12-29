@@ -18,17 +18,18 @@ The registers are not separate dialects and do not use different alphabets.
 
 ## 2. Alphabet and phonology
 
-The alphabet contains 32 approved characters:
+The alphabet contains 33 approved characters:
 
 - Vowels (6): A, E, I, O, U, AE.
-- Consonants (26): B, D, F, G, GH, H, J, K, L, M, N, NG, P, R, S, T, TS, V, W, Y, Z, DH, TH, SH, ZH, CH.
+- Consonants (27): B, D, F, G, GH, H, J, K, L, M, N, NG, P, R, S, T, TS, TZ, V, W, Y, Z, DH, TH, SH, ZH, CH.
 
-TH, SH, ZH, CH, GH, NG, TS, and DH are each one Aethryn letter and one consonant, even though their Latin transliterations use multiple letters.
+TH, SH, ZH, CH, GH, NG, TS, TZ, and DH are each one Aethryn letter and one consonant, even though their Latin transliterations use multiple letters.
 
 - CH represents the distinctly throaty voiceless velar fricative /x/, as in Scottish “loch.”
 - GH represents voiced velar fricative /ɣ/, the voiced counterpart to CH /x/.
 - NG represents voiced velar nasal /ŋ/, as in “sing.”
 - TS represents voiceless alveolar affricate /ts/.
+- TZ represents voiceless alveolar lateral affricate /t͡ɬ/, the Welsh “ll” sound.
 - DH represents voiced dental fricative /ð/, as in “this,” the voiced counterpart to TH /θ/.
 - The dedicated GH, NG, TS, and DH glyph designs are authoritative in their respective artwork sheets under `artwork/`.
 - CH has no separate soft pronunciation and is available in both Everyday and Formal registers.
@@ -331,3 +332,6 @@ This document records the current approved architecture. It does not imply that 
 - DHL (D + H + L) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHL as a coda.
 
 - DHTS (D + H + TS) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHTS as a coda.
+
+
+- DHTZ (D + H + TZ) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHTZ as a coda.
