@@ -27,12 +27,12 @@ This file records decisions explicitly approved by the user. It is a concise ind
 - Default stress is first syllable.
 - Moderate + Complex register-sensitive phonology selected.
 - Syllable templates approved: Everyday (C)(C)V(C)(C); Formal (C)(C)(C)V(C)(C)(C); each syllable has exactly one vowel sound.
-- Everyday uses a defined core of familiar two-consonant clusters; Formal inherits these and adds selected, deliberately approved three-consonant clusters.
+- Everyday uses a growing core of familiar, pronounceable clusters; its initial inventories are starting points, not ceilings. Formal inherits all Everyday clusters and adds selected, deliberately approved clusters, including some three-consonant clusters. Everyday speech should not be artificially restricted merely to make Formal more complex; evaluate clusters for naturalness and usefulness in their register.
 - Cluster legality is position-specific; onset permission does not automatically permit the same cluster in coda position.
 - Initial Everyday onset inventory approved: BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR, THR, SHR. This is a starting inventory, not an exhaustive list.
 - THR (TH + R) and SHR (SH + R) are approved Everyday two-consonant onset clusters; TH and SH each count as one consonant.
 - THL (TH + L), SHL (SH + L), and ZHR (ZH + R) are approved Formal-only two-consonant onset clusters, not part of the Everyday inventory. ZHL (ZH + L) is approved as a Formal-only two-consonant onset cluster; it is not part of the Everyday inventory.
-- Formal three-consonant onset examples STR, SKR, and SPR are illustrative candidates, not a finalized complete inventory.
+- STR (S + T + R) is approved as a Formal-only three-consonant onset cluster. SKR and SPR remain candidates under consideration, not approved clusters.
 - Initial Everyday coda inventory approved: LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT, NTH, LTH, RTH, STH, MTH, NCH, RCH, LP, RP (/rp/), RZ (/rz/). LP (/lp/), RP (/rp/), and RZ (/rz/) are approved as Everyday two-consonant coda clusters and are therefore available in Formal. NCH (N + CH) and RCH (R + CH) are Everyday two-consonant coda clusters. LCH (L + CH), SCH (S + CH), ZHR (ZH + R), and ZHL (ZH + L) are approved as Formal-only two-consonant coda clusters. CH counts as one consonant. These are two-consonant syllable-ending clusters and the list is an initial inventory, not exhaustive. NTH (N + TH), LTH (L + TH), RTH (R + TH), STH (S + TH), and MTH (M + TH) are explicitly approved; TH counts as one consonant.
 - TH, SH, and ZH are approved as single-consonant Everyday syllable codas; DH (/ð/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Each is one consonant, not a cluster.
 - S (/s/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Existing approved S-containing coda clusters remain valid; other S-containing clusters require separate approval.
@@ -121,6 +121,10 @@ This file records decisions explicitly approved by the user. It is a concise ind
 - Pending conflicts remain unresolved until explicitly resolved.
 - Event lifecycle distinguishes intended, active, paused, ended, cancelled, aborted; failure is an outcome, not a lifecycle status.
 - Outcomes can be multiple, revised, disputed, actual or assessed, unknown, undetermined, unassessed, intended or unintended.
+
+## Future colloquial development
+
+- After the core phonology and everyday vocabulary are established, develop colloquial speech patterns such as natural reductions, informal expressions, and slang. These are future design considerations, not finalized rules.
 
 ## Status policy
 
