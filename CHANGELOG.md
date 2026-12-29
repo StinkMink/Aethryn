@@ -14,3 +14,9 @@ All notable specification and documentation changes are recorded here.
 - Recorded approved epistemic distinctions: belief, knowledge, assumption, expectation, recognition.
 - Recorded approved information-source distinctions: direct experience, direct observation, reported information, inference.
 - Added a translator roadmap emphasizing a data-driven Everyday-first implementation.
+
+## 2026-12-28 — Artwork archive documented
+
+- Inspected the supplied `Aethryn Full.zip` and confirmed it contains seven JPEG charts covering all 27 approved glyphs.
+- Added `artwork/README.md` with the archive inventory and transfer status.
+- Updated phonology documentation to identify the supplied artwork as the visual authority and clarify that the binary assets are not yet committed.
