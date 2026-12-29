@@ -123,3 +123,5 @@ DHTH (D + H + TH) is approved as a Formal-only three-consonant syllable onset cl
 DHTS (D + H + TS) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHTS as a coda.
 
 DHTZ (D + H + TZ) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHTZ as a coda.
+
+DHD (D + H + D) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHD as a coda.
