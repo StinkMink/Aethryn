@@ -61,4 +61,4 @@ The following documentation remains to be added from the source artwork:
 - Proportions and construction.
 - Handwritten and printed variants, if any.
 
-The exact archive has not yet been transferred into this repository.
+The user has supplied the complete approved artwork archive (seven JPEG reference charts in `Aethryn Full.zip`). The chart inventory and transfer status are documented in [the artwork README](../artwork/README.md). The binary archive and JPEGs have not yet been committed; the connected GitHub file-writing actions currently exposed in this session accept UTF-8 text or base64 text payloads, but do not accept a local file path or binary upload argument.
