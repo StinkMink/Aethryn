@@ -74,7 +74,13 @@ Other combinations involving TH, SH, and ZH remain subject to individual review.
 
 Formal three-consonant onset examples under consideration include STR, SKR, and SPR. These are examples of the intended expansion, not a finalized complete inventory.
 
-Coda (syllable-ending) clusters have a separate inventory that remains to be developed.
+### Initial Everyday syllable-coda inventory
+
+The following two-consonant syllable-ending clusters are approved as the initial Everyday coda inventory, not as an exhaustive list:
+
+LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT.
+
+Coda legality is independent of onset legality. Approval of an onset cluster does not automatically permit it in coda position. Formal coda clusters and any additional special combinations remain to be reviewed.
 
 ## Glyph artwork
 
