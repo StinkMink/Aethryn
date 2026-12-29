@@ -2,7 +2,7 @@
 
 ## Status
 
-The initial vocabulary is a draft, not a finalized dictionary. Before translator use, all spellings must be audited against the 27-character alphabet, phonology, and orthographic conventions.
+The initial vocabulary is a draft, not a finalized dictionary. Before translator use, all spellings must be audited against the 32-character alphabet, phonology, and orthographic conventions.
 
 ## Initial conceptual-root draft
 
@@ -31,7 +31,7 @@ The initial vocabulary is a draft, not a finalized dictionary. Before translator
 
 ## Audit requirements
 
-- Check every spelling against the approved 27-character inventory.
+- Check every spelling against the approved 32-character inventory.
 - Clarify how transliterations containing doubled letters or digraphs map to Aethryn characters.
 - Check syllable structure and consonant clusters by register.
 - Separate central meaning from contextual extensions.
