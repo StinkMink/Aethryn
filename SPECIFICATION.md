@@ -57,7 +57,7 @@ Approved cluster policy:
 - THR (TH + R) and SHR (SH + R) are approved Everyday two-consonant onset clusters; TH and SH each count as one consonant.
 - THL (TH + L), SHL (SH + L), and ZHR (ZH + R) are approved Formal-only two-consonant onset clusters, not part of the Everyday inventory. ZHL (ZH + L) is not approved and remains excluded pending any future review.
 - STR, SKR, and SPR are illustrative Formal three-consonant onset candidates, not yet a finalized complete inventory.
-- Initial Everyday coda inventory: LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT. These approved two-consonant syllable-ending clusters form a starting inventory, not an exhaustive list.
+- Initial Everyday coda inventory: LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT, NTH, LTH, RTH. These approved two-consonant syllable-ending clusters form a starting inventory, not an exhaustive list. NTH (N + TH), LTH (L + TH), and RTH (R + TH) are explicitly approved; TH counts as one consonant.
 - TH, SH, and ZH are also approved as single-consonant Everyday syllable codas; each is one consonant, not a cluster.
 - Coda legality is separate from onset legality; approval of an onset cluster does not automatically permit it in coda position.
 
