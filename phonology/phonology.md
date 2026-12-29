@@ -2,7 +2,7 @@
 
 ## Alphabet inventory
 
-Aethryn has 33 approved characters.
+Aethryn has 34 approved characters.
 
 ### Vowels
 
@@ -19,9 +19,9 @@ AE is one Aethryn character and one vowel sound, not a sequence of A + E.
 
 ### Consonants
 
-B, D, F, G, GH, H, J, K, L, M, N, NG, P, R, S, T, TS, TZ, V, W, Y, Z, DH, TH, SH, ZH, CH.
+B, D, F, G, GH, H, J, K, L, M, N, NG, P, Q, R, S, T, TS, TZ, V, W, Y, Z, DH, TH, SH, ZH, CH.
 
-TH, SH, ZH, CH, GH, NG, TS, TZ, and DH are each single Aethryn characters despite their multi-letter Latin transliterations.
+TH, SH, ZH, CH, GH, NG, TS, TZ, and DH are each single Aethryn characters despite their multi-letter Latin transliterations. Q is also one Aethryn character and one consonant.
 
 Pronunciation anchors:
 - TH: “th” in think
@@ -33,6 +33,7 @@ Pronunciation anchors:
 - TS: voiceless alveolar affricate /ts/, as at the end of “cats”
 - TZ: voiceless alveolar lateral affricate /t͡ɬ/, the Welsh “ll” sound
 - DH: voiced dental fricative /ð/, as in “this”; the voiced counterpart to TH /θ/
+- Q: voiceless uvular stop /q/, articulated with the back of the tongue against the uvula; distinct from the voiceless velar stop /k/ represented by K
 - R: lightly tapped or rolled
 - Other consonants use familiar standard English equivalents unless a later approved specification refines them.
 
@@ -58,7 +59,7 @@ Each syllable contains exactly one vowel sound.
 | Everyday | (C)(C)V(C)(C) |
 | Formal | (C)(C)(C)V(C)(C)(C) |
 
-Here, C represents one consonant and V one vowel sound. TH, SH, ZH, CH, GH, NG, TS, TZ, and DH each count as one consonant.
+Here, C represents one consonant and V one vowel sound. TH, SH, ZH, CH, GH, NG, TS, TZ, DH, and Q each count as one consonant.
 
 ### Approved consonant-cluster policy
 
