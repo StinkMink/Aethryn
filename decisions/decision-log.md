@@ -129,3 +129,4 @@ This file records decisions explicitly approved by the user. It is a concise ind
 ## Status policy
 
 A decision is added here only after explicit approval. Proposals, examples, and draft roots remain provisional unless explicitly promoted. Exact grammatical forms can remain unresolved even when their semantic distinctions are approved.
+- 2026-12-29: Approved DHGH (D + H + GH) as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; the current Formal-only status is not a permanent exclusion. This is an onset-only approval and does not approve DHGH as a coda.
