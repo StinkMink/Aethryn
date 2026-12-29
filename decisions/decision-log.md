@@ -43,6 +43,7 @@ This file records decisions explicitly approved by the user. It is a concise ind
 - W (/w/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing W require separate approval.
 - H (/h/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing H require separate approval.
 - Y (/j/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing Y require separate approval.
+- J (/dʒ/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing J require separate approval.
 - Coda legality is separate from onset legality; onset approval does not automatically permit the same cluster in coda position. Formal coda clusters and additional special coda combinations remain unresolved.
 - User-supplied glyph artwork is authoritative. The CH expansion sheet `artwork/Aethryn Consonants_CH.jpg` is committed; the original seven-chart archive's transfer status remains documented in the artwork README.
 
