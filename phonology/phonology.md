@@ -2,7 +2,7 @@
 
 ## Alphabet inventory
 
-Aethryn has 27 approved characters.
+Aethryn has 28 approved characters.
 
 ### Vowels
 
@@ -19,14 +19,15 @@ AE is one Aethryn character and one vowel sound, not a sequence of A + E.
 
 ### Consonants
 
-B, D, F, G, H, J, K, L, M, N, P, R, S, T, V, W, Y, Z, TH, SH, ZH.
+B, D, F, G, H, J, K, L, M, N, P, R, S, T, V, W, Y, Z, TH, SH, ZH, CH.
 
-TH, SH, and ZH are single Aethryn characters despite their two-letter Latin transliterations.
+TH, SH, ZH, and CH are each single Aethryn characters despite their two-letter Latin transliterations.
 
 Pronunciation anchors:
 - TH: “th” in think
 - SH: “sh” in ship
 - ZH: “s” in measure
+- CH: voiceless velar fricative /x/, as in Scottish “loch”; distinctly throaty, with no separate soft pronunciation
 - R: lightly tapped or rolled
 - Other consonants use familiar standard English equivalents unless a later approved specification refines them.
 
@@ -52,7 +53,7 @@ Each syllable contains exactly one vowel sound.
 | Everyday | (C)(C)V(C)(C) |
 | Formal | (C)(C)(C)V(C)(C)(C) |
 
-Here, C represents one consonant and V one vowel sound. TH, SH, and ZH each count as one consonant.
+Here, C represents one consonant and V one vowel sound. TH, SH, ZH, and CH each count as one consonant.
 
 ### Approved consonant-cluster policy
 
@@ -86,7 +87,7 @@ Coda legality is independent of onset legality. Approval of an onset cluster doe
 
 ## Glyph artwork
 
-All 27 glyph designs have been approved by the user. The complete user-supplied archive is the source of truth. Do not recreate, substitute, or reinterpret designs from descriptions.
+All 28 glyph designs have been approved by the user. The user-supplied artwork is the source of truth. Do not recreate, substitute, or reinterpret designs from descriptions.
 
 The following documentation remains to be added from the source artwork:
 - Individual glyph image/vector.
@@ -95,4 +96,4 @@ The following documentation remains to be added from the source artwork:
 - Proportions and construction.
 - Handwritten and printed variants, if any.
 
-The user has supplied the complete approved artwork archive (seven JPEG reference charts in `Aethryn Full.zip`). The chart inventory and transfer status are documented in [the artwork README](../artwork/README.md). The binary archive and JPEGs have not yet been committed; the connected GitHub file-writing actions currently exposed in this session accept UTF-8 text or base64 text payloads, but do not accept a local file path or binary upload argument.
+The original seven-chart artwork archive is supplemented by the separately supplied `Aethryn Consonants_CH.jpg` reference sheet. The CH sheet is committed under `artwork/` and linked from [the artwork README](../artwork/README.md). Its glyph design is authoritative; the chart's sample words are illustrative and are not automatically canonical vocabulary.
