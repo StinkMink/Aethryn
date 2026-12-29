@@ -74,7 +74,7 @@ Here, C represents one consonant and V one vowel sound. TH, SH, ZH, CH, GH, NG, 
 
 The following two-consonant opening clusters are approved as the initial inventory, not as an exhaustive list:
 
-BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR, THR, SHR, CHR, GHR, CHL, GHL, THL, SHL, ZHR, ZHL, CHW, GHW, CHY, GHY, CHN, GHN, CHM, GHM, CHNG, GHNG, QL, QR, QW, QY, QN, QM.
+BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR, THR, SHR, CHR, GHR, CHL, GHL, THL, SHL, ZHR, ZHL, CHW, GHW, CHY, GHY, CHN, GHN, CHM, GHM, CHNG, GHNG, QL, QR, QW, QY, QN, QM, TZR.
 
 THR (TH + R) and SHR (SH + R) are approved Everyday onset clusters. Because TH and SH each count as one consonant, both are two-consonant clusters.
 
@@ -159,7 +159,7 @@ DHZHTH (DH + ZH + TH) is approved as a Formal-only three-consonant syllable onse
 DHZHSH (DH + ZH + SH) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHZHSH as a coda.
 DHZHZH (DH + ZH + ZH) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHZHZH as a coda.
 
-TZR (TZ + R) is approved as a Formal-only two-consonant syllable onset cluster. The sequence pairs a distinctive Aethryn consonant with a liquid release, adding a recognizable sound contour without making it obligatory in Everyday speech. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve TZR as a coda.
+TZR (TZ + R) is approved as a two-consonant syllable onset cluster in both Everyday and Formal registers. The sequence pairs a distinctive Aethryn consonant with a liquid release, adding a recognizable sound contour without making it obligatory in Everyday speech. This approval applies only to onset position and does not approve TZR as a coda.
 CHR (CH + R) is approved as a two-consonant syllable onset cluster in both Everyday and Formal registers. The sequence pairs a distinctive Aethryn consonant with a liquid release, adding a recognizable sound contour without making it obligatory in Everyday speech. This approval applies only to onset position and does not approve CHR as a coda.
 GHR (GH + R) is approved as a two-consonant syllable onset cluster in both Everyday and Formal registers. The sequence pairs a distinctive Aethryn consonant with a liquid release, adding a recognizable sound contour without making it obligatory in Everyday speech. This approval applies only to onset position and does not approve GHR as a coda.
 
