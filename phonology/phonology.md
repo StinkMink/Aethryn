@@ -85,9 +85,9 @@ The following two-consonant syllable-ending clusters are approved as the initial
 
 LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT, NTH, LTH, RTH, STH, MTH, NCH, RCH.
 
-The single consonants TH, SH, ZH, B (/b/), P (/p/), D (/d/), T (/t/), M (/m/), N (/n/), G (/g/), K (/k/), NG (/ŋ/), GH (/ɣ/), DH (/ð/), TS (/ts/), and CH (/x/) are approved as syllable codas in both Everyday and Formal registers. Each is one consonant, not a cluster. NTH (N + TH), LTH (L + TH), RTH (R + TH), STH (S + TH), MTH (M + TH), and NCH (N + CH) are approved Everyday two-consonant coda clusters. CH and TH each count as one consonant. LCH (L + CH) and SCH (S + CH) are approved as Formal-only two-consonant coda clusters. RCH (R + CH) is approved as an Everyday two-consonant coda cluster; as with other Everyday clusters, it is also available in Formal.
+The single consonants TH, SH, ZH, B (/b/), P (/p/), D (/d/), T (/t/), M (/m/), N (/n/), L (/l/), G (/g/), K (/k/), NG (/ŋ/), GH (/ɣ/), DH (/ð/), TS (/ts/), and CH (/x/) are approved as syllable codas in both Everyday and Formal registers. Each is one consonant, not a cluster. NTH (N + TH), LTH (L + TH), RTH (R + TH), STH (S + TH), MTH (M + TH), and NCH (N + CH) are approved Everyday two-consonant coda clusters. CH and TH each count as one consonant. LCH (L + CH) and SCH (S + CH) are approved as Formal-only two-consonant coda clusters. RCH (R + CH) is approved as an Everyday two-consonant coda cluster; as with other Everyday clusters, it is also available in Formal.
 
-B, P, D, T, M, N, G, K, NG, GH, DH, TS, and CH are approved only as single-consonant codas at this stage; clusters containing any of them require separate approval. Coda legality is independent of onset legality. Approval of an onset cluster does not automatically permit it in coda position. Other Formal coda clusters and additional special combinations remain to be reviewed.
+B, P, D, T, M, N, L, G, K, NG, GH, DH, TS, and CH are approved only as single-consonant codas at this stage; clusters containing any of them require separate approval. Coda legality is independent of onset legality. Approval of an onset cluster does not automatically permit it in coda position. Other Formal coda clusters and additional special combinations remain to be reviewed.
 
 ## Glyph artwork
 
