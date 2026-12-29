@@ -2,7 +2,7 @@
 
 ## Alphabet inventory
 
-Aethryn has 32 approved characters.
+Aethryn has 33 approved characters.
 
 ### Vowels
 
@@ -19,9 +19,9 @@ AE is one Aethryn character and one vowel sound, not a sequence of A + E.
 
 ### Consonants
 
-B, D, F, G, GH, H, J, K, L, M, N, NG, P, R, S, T, TS, V, W, Y, Z, DH, TH, SH, ZH, CH.
+B, D, F, G, GH, H, J, K, L, M, N, NG, P, R, S, T, TS, TZ, V, W, Y, Z, DH, TH, SH, ZH, CH.
 
-TH, SH, ZH, CH, GH, NG, TS, and DH are each single Aethryn characters despite their multi-letter Latin transliterations.
+TH, SH, ZH, CH, GH, NG, TS, TZ, and DH are each single Aethryn characters despite their multi-letter Latin transliterations.
 
 Pronunciation anchors:
 - TH: “th” in think
@@ -31,6 +31,7 @@ Pronunciation anchors:
 - GH: voiced velar fricative /ɣ/, the voiced counterpart to CH /x/
 - NG: voiced velar nasal /ŋ/, as in “sing”
 - TS: voiceless alveolar affricate /ts/, as at the end of “cats”
+- TZ: voiceless alveolar lateral affricate /t͡ɬ/, the Welsh “ll” sound
 - DH: voiced dental fricative /ð/, as in “this”; the voiced counterpart to TH /θ/
 - R: lightly tapped or rolled
 - Other consonants use familiar standard English equivalents unless a later approved specification refines them.
@@ -57,7 +58,7 @@ Each syllable contains exactly one vowel sound.
 | Everyday | (C)(C)V(C)(C) |
 | Formal | (C)(C)(C)V(C)(C)(C) |
 
-Here, C represents one consonant and V one vowel sound. TH, SH, ZH, CH, GH, NG, TS, and DH each count as one consonant.
+Here, C represents one consonant and V one vowel sound. TH, SH, ZH, CH, GH, NG, TS, TZ, and DH each count as one consonant.
 
 ### Approved consonant-cluster policy
 
@@ -120,3 +121,5 @@ DHB (D + H + B) is approved as a Formal-only three-consonant syllable onset clus
 DHY (D + H + Y) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHY as a coda.
 DHTH (D + H + TH) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHTH as a coda.
 DHTS (D + H + TS) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHTS as a coda.
+
+DHTZ (D + H + TZ) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHTZ as a coda.
