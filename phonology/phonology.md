@@ -78,7 +78,7 @@ THR (TH + R) and SHR (SH + R) are approved Everyday onset clusters. Because TH a
 
 Other combinations involving TH, SH, and ZH remain subject to individual review. THL (TH + L), SHL (SH + L), ZHR (ZH + R), and ZHL (ZH + L) are approved Formal-only two-consonant onset clusters; they are not part of the Everyday inventory.
 
-STR (S + T + R), SKR (S + K + R), SPR (S + P + R), KTR (K + T + R), PTR (P + T + R), GTR (G + T + R), DTR (D + T + R), BTR (B + T + R), FTR (F + T + R), VTR (V + T + R), VDR (V + D + R), VKR (V + K + R), VPR (V + P + R), VBR (V + B + R), and VGR (V + G + R) are approved as Formal-only three-consonant onset clusters. DTR's, BTR's, FTR's, VTR's, VDR's, VKR's, VPR's, VBR's and VGR's Everyday eligibility remains open for later consideration; their current Formal-only status is not a permanent exclusion. This is not a finalized complete Formal inventory.
+STR (S + T + R), SKR (S + K + R), SPR (S + P + R), KTR (K + T + R), PTR (P + T + R), GTR (G + T + R), DTR (D + T + R), BTR (B + T + R), FTR (F + T + R), VTR (V + T + R), VDR (V + D + R), VKR (V + K + R), VPR (V + P + R), VBR (V + B + R), VGR (V + G + R), and VFR (V + F + R) are approved as Formal-only three-consonant onset clusters. DTR's, BTR's, FTR's, VTR's, VDR's, VKR's, VPR's, VBR's, VGR's and VFR's Everyday eligibility remains open for later consideration; their current Formal-only status is not a permanent exclusion. This is not a finalized complete Formal inventory.
 
 The Everyday onset inventory is an initial core rather than a hard limit. Additional clusters may be approved for Everyday when they support natural, flowing ordinary speech; complexity alone is not a reason to reserve a cluster for Formal.
 
