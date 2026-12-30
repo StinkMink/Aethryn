@@ -41,6 +41,8 @@ This file records decisions explicitly approved by the user. It is a concise ind
 **Current Everyday two-consonant onset total (2026-12-29): 51.** This count includes the initial core and later Everyday promotions, including QTS, QTZ, and QJ. The initial list above is a historical starting inventory, not the complete current register inventory; later decisions determine current status.
 
 **Current Everyday two-consonant coda total (2026-12-29): 232.** This count includes the initial core and all later Everyday promotions. The initial list above is a historical starting inventory, not the complete current register inventory; later decisions determine current status. Formal-only coda clusters are not included.
+
+**Current Formal-only two-consonant coda set (2026-12-29): 22 clusters:** LCH, SCH, TL, TR, DL, DR, PM, TN, KNG, NL, NR, VB, TZL, QNG, QW, QY, QCH, QGH, QH, CHQ, KQ, and GQ. This is the current retained set after later promotions; in particular, ZHR and ZHL were subsequently promoted to Everyday + Formal coda use. QG and QK remain unapproved as Q-initial codas and are not included in this set. Everyday eligibility for the 22 retained clusters remains open to future review.
 - TH, SH, and ZH are approved as single-consonant Everyday syllable codas; DH (/ð/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Each is one consonant, not a cluster.
 - S (/s/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Existing approved S-containing coda clusters remain valid; other S-containing clusters require separate approval.
 - V (/v/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing V require separate approval.
