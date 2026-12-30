@@ -918,3 +918,5 @@ DR (D + R) is promoted from Formal-only to Everyday + Formal two-consonant coda 
 - Written characters remain visually independent and do not connect to neighboring characters; Aethryn is not a cursive or joined script.
 - Separate words with ordinary visible spaces.
 - Use familiar, standard punctuation conventions for now, including periods, commas, question marks, and exclamation marks. Aethryn does not require a unique punctuation system at this stage; this is a practical current convention that may be revised later.
+
+- Preserve the approved artwork as the authoritative visual design for each Aethryn glyph. Many glyphs may already be crisp and well defined and should remain faithful to their existing forms. Apply only selective, minor refinements where genuinely needed to improve construction, consistency, or readability; do not redesign glyphs merely for uniformity. Any refinement must retain the glyph's identity, distinctive proportions, and intended character.
