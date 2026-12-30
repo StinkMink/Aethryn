@@ -16,7 +16,7 @@ Two registers share one underlying language:
 
 The registers are not separate dialects and do not use different alphabets.
 
-## 2. Alphabet and phonology
+## 2. Alphabet and phonology\n\n### Script character independence\nAll written Aethryn characters remain visually independent and do not connect to neighboring characters. The script is not cursive or joined. This decision establishes character separation only; it does not independently settle writing direction, spacing, punctuation, capitalization, or other orthographic conventions.
 
 The alphabet contains 34 approved characters:
 
