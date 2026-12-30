@@ -888,6 +888,9 @@ All **28 approved consonants** in the Aethryn alphabet are available as a single
 
 ## Script conventions
 
+- 2026-12-30: Approved the six vowel glyphs (A, E, I, O, U, and AE) as digital vector master artwork. The approved set uses selectively smoothed cubic Bézier paths to remove raster jaggedness and minor contour wobble while preserving the original glyph silhouettes, distinctive proportions, pointed terminals, and internal details. The original reference chart remains the visual source of truth; the SVGs are the approved digital masters. The user will add the vector archive to the repository. Apply the same careful vectorization approach to the consonants, but review each consonant against its authoritative artwork before approval.
+
+
 - 2026-12-30: Approved visually independent written characters and ordinary visible spaces between words. Aethryn characters remain separate and do not connect to neighboring characters; the script is not cursive or joined. Words are separated by normal visible spaces. These decisions establish character separation and word spacing only; writing direction, punctuation, capitalization, line-breaking, and other orthographic conventions remain undecided.
 - 2026-12-30: Approved left-to-right writing direction. Aethryn is written horizontally from left to right. This establishes the normal line direction only; punctuation, capitalization, and other orthographic conventions remain separately undecided.
 
