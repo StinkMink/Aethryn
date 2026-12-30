@@ -57,6 +57,10 @@ Words retain their established lexical stress patterns in connected speech: firs
 
 Unstressed vowels may be shorter and somewhat less deliberately articulated in ordinary or rapid speech. Their phonological quality and identity must remain those of the underlying Aethryn vowel; do not introduce automatic schwa-like neutralization, substitution, or merging between vowel categories. Careful and Formal speech may use more deliberate articulation, while natural conversational pace may soften articulatory precision without changing vowel quality. Emphasis or expressive delivery may lengthen a vowel. These variations affect duration and degree of articulatory precision only; they do not change vowel inventory, syllable nuclei, or the one-vowel-sound-per-syllable rule.
 
+### Consonant softening in connected speech
+
+Consonants may be articulated with less force or precision in ordinary and rapid speech, especially in fluent transitions between sounds and words. Their underlying phonological identities must remain recognizable. This may affect articulatory force, duration, or the sharpness of a release, but it does not authorize automatic consonant deletion, substitution, or a change to another phoneme. Natural coarticulation is welcome as long as neighboring consonants remain identifiable and approved syllable structures and cluster permissions are preserved. Careful and Formal speech may use more deliberate articulation; conversational delivery may be lighter. These are natural performance variations, not changes to the consonant inventory or phonotactic rules.
+
 ## Register-sensitive phonotactics
 
 The user selected a mixture of Moderate and Complex phonology.
