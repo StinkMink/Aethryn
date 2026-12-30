@@ -104,6 +104,13 @@ DHB (D + H + B) is approved as a Formal-only three-consonant syllable onset clus
 
 - DHTH (D + H + TH) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHTH as a coda.
 
+- When multiple consonants occur between adjacent vowel nuclei, prefer the largest permitted onset for the following syllable: assign as many intervening consonants as possible to that onset, provided any preceding coda is also permitted and both syllables fit the relevant register's approved templates.
+- This maximal-onset preference is a default, not an absolute rule. Morphology, established word structure, or the need to preserve valid syllable structures may justify another division. It does not approve new clusters or expand the syllable templates.
+
+### Musicality as a phonological design principle
+
+Aethryn should be designed to flow naturally and sound rhythmic, graceful, and potentially musical to an outside listener, while retaining enough contrast to express force, solemnity, sharpness, and other moods. Evaluate word-level sound patterns and later sentence-level rhythm not only for individual pronounceability, but also for how sounds connect across syllables and words. Favor smooth transitions and varied cadence without making words monotonous or sacrificing vowel clarity, consonant identity, phonotactic validity, or Aethryn's distinctive sound. Musicality is a guiding design goal, not permission to override approved syllable templates or cluster restrictions.
+
 ### Reserved future lexical and cultural concept: Orella
 
 - **Orella** is a reserved prospective special word/name for future development.
