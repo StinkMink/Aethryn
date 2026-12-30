@@ -66,6 +66,7 @@ Approved cluster policy:
 - Cluster proposals are evaluated for naturalness and usefulness in their register. Everyday speech should not be artificially restricted merely to make Formal more complex.
 - Not every possible consonant combination is permitted; clusters are approved individually.
 - Cluster legality is position-specific. An onset cluster is not automatically permitted in coda position, or vice versa.
+- Technical cluster listings show explicit grapheme segmentation with plus signs (for example, `D + H + R` versus `DH + R`). Bare Latin transliterations can be ambiguous because multi-letter graphemes such as DH, SH, ZH, CH, GH, NG, TS, and TZ each represent one consonant. The native script distinguishes the letters; explicit segmentation keeps technical Latin documentation unambiguous.
 - Initial Everyday onset inventory: BR, DR, FL, KL, KR, PL, PR, SK, SL, SM, SN, ST, TR, THR, SHR, CHR, GHR, CHL, GHL, THL, SHL, ZHR, ZHL, CHW, GHW, CHY, GHY, CHN, GHN, CHM, GHM, CHNG, GHNG, QL, QR, QW, QY, QN, QM, QF, QV, QTH, QDH, QS, QZ, QSH, QZH, QTS, QTZ, QJ, TZR. This is a starting inventory, not an exhaustive list.
 - THR (TH + R) and SHR (SH + R) are approved Everyday two-consonant onset clusters; TH and SH each count as one consonant.
 - THL (TH + L), SHL (SH + L), ZHR (ZH + R), and ZHL (ZH + L) are approved Everyday two-consonant onset clusters and are therefore also available in Formal.
