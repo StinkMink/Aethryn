@@ -68,6 +68,7 @@ Here, C represents one consonant and V one vowel sound. TH, SH, ZH, CH, GH, NG, 
 - Cluster proposals are evaluated for naturalness and usefulness in their register. Everyday speech should not be artificially restricted merely to make Formal more complex.
 - Not every theoretically possible consonant combination is permitted; clusters are approved individually.
 - Cluster legality is position-specific. A cluster permitted at the beginning of a syllable is not automatically permitted at the end, or vice versa.
+- In technical cluster listings, show explicit grapheme segmentation with plus signs (for example, `D + H + R` versus `DH + R`). A bare Latin transliteration can be ambiguous because multi-letter graphemes such as DH, SH, ZH, CH, GH, NG, TS, and TZ each represent one consonant. The native Aethryn script distinguishes the letters; this convention makes Latin technical documentation equally unambiguous.
 - The goal is natural, flowing Everyday pronunciation and a more elaborate but still pronounceable Formal register.
 
 ### Initial Everyday syllable-onset candidates
