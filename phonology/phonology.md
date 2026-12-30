@@ -906,6 +906,8 @@ DR (D + R) is promoted from Formal-only to Everyday + Formal two-consonant coda 
 
 ## Script conventions
 
+- Write Aethryn horizontally from left to right. This establishes the normal line direction; it does not by itself determine punctuation, capitalization, or other orthographic conventions.
+
 - Written characters remain visually independent and do not connect to neighboring characters; Aethryn is not a cursive or joined script.
 - Separate words with ordinary visible spaces.
 - These decisions establish character separation and word spacing only. They do not, by themselves, settle writing direction, punctuation, capitalization, line-breaking, or other orthographic conventions.
