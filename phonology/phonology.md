@@ -43,8 +43,9 @@ Pronunciation anchors:
 2. AE is a single character and vowel phoneme /eɪ/.
 3. Adjacent ordinary vowels are pronounced separately; no automatic diphthongs.
 4. Adjacent ordinary vowels normally form separate syllable nuclei.
-5. Vowel length is not automatically changed by doubling a vowel; length is lexical unless explicitly marked by a future rule.
-6. Default stress falls on the first syllable unless a marked exception is established.
+5. Transitions between adjacent vowel nuclei are naturally variable, with smooth connection as the default. Vowels remain distinct and independently identifiable; repeated vowels do not collapse into one prolonged nucleus, and contrasting vowels may have a slightly more noticeable transition where natural. Delivery may vary with emphasis, formality, emotion, or cadence, without changing the underlying syllable structure. This is a pronunciation preference, not permission to create diphthongs or combine vowel nuclei.
+6. Vowel length is not automatically changed by doubling a vowel; length is lexical unless explicitly marked by a future rule.
+7. Default stress falls on the first syllable unless a marked exception is established.
 
 ## Register-sensitive phonotactics
 
