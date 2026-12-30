@@ -1118,6 +1118,8 @@ All **28 approved consonants** in the Aethryn alphabet are available as a single
 
 - Establish a shared vertical design structure for digital glyphs: use a consistent baseline and a common main-body height zone. Individual glyphs may extend above or below that zone when their designs require it; do not force every character into identical vertical bounds. Set glyph widths according to their shapes, and use optical adjustments so neighboring characters appear visually balanced rather than relying only on mathematically identical dimensions. Preserve the distinctive proportions and character of each approved glyph.
 
+- Use optical character spacing rather than mechanically equal gaps. Give each glyph a width appropriate to its shape, then adjust its side spacing so neighboring glyphs appear visually balanced. Allow individual spacing corrections for curved, pointed, or unusually wide forms; do not connect or overlap characters. Make ordinary word spaces visibly wider than character gaps.
+
 - Written characters remain visually independent and do not connect to neighboring characters; Aethryn is not a cursive or joined script.
 - Separate words with ordinary visible spaces.
 - Use familiar, standard punctuation conventions for now, including periods, commas, question marks, and exclamation marks. Aethryn does not require a unique punctuation system at this stage; this practical convention may be revised later.
