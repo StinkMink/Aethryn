@@ -50,6 +50,7 @@ Approved phonological principles:
 - AE is one character and one vowel sound.
 - Adjacent ordinary vowels are pronounced separately; no automatic diphthongs.
 - Adjacent ordinary vowels normally form separate syllable nuclei.
+- Transitions between adjacent vowel nuclei are naturally variable, with smooth connection as the default. Vowels remain distinct and independently identifiable; repeated vowels do not collapse into one prolonged nucleus, and contrasting vowels may have a slightly more noticeable transition where natural. Delivery may vary with emphasis, formality, emotion, or cadence, without changing the underlying syllable structure. This is a pronunciation preference, not permission to create diphthongs or combine vowel nuclei.
 - No automatic vowel-length change from doubled vowels; length is lexical unless a future rule says otherwise.
 - Default stress is on the first syllable unless a marked exception is established.
 - R is lightly tapped or rolled; TH, SH, and ZH have the values represented by “think,” “ship,” and “measure.” CH is /x/, as in Scottish “loch.”
