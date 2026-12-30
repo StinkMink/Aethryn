@@ -81,9 +81,9 @@ Approved cluster policy:
 **Current Everyday two-consonant coda total (2026-12-29): 232.** This count includes the initial core and all later Everyday promotions. The initial list above is a historical starting inventory, not the complete current register inventory; later decisions determine current status. Formal-only coda clusters are not included.
 
 **Current Formal-only two-consonant coda set (2026-12-29): 22 clusters:** LCH, SCH, TL, TR, DL, DR, PM, TN, KNG, NL, NR, VB, TZL, QNG, QW, QY, QCH, QGH, QH, CHQ, KQ, and GQ. This is the current retained set after later promotions; in particular, ZHR and ZHL were subsequently promoted to Everyday + Formal coda use. QG and QK remain unapproved as Q-initial codas and are not included in this set. Everyday eligibility for the 22 retained clusters remains open to future review.
-- TH, SH, ZH, S (/s/), Z (/z/), W (/w/), H (/h/), Y (/j/), J (/dʒ/), V (/v/), F (/f/), B (/b/), P (/p/), D (/d/), T (/t/), M (/m/), N (/n/), L (/l/), G (/g/), K (/k/), NG (/ŋ/), GH (/ɣ/), DH (/ð/), TS (/ts/), and CH (/x/) are approved as single-consonant syllable codas in both Everyday and Formal registers; each is one consonant, not a cluster.
+- TH, SH, ZH, S (/s/), Z (/z/), W (/w/), H (/h/), Y (/j/), J (/dʒ/), V (/v/), F (/f/), B (/b/), P (/p/), D (/d/), T (/t/), M (/m/), N (/n/), L (/l/), R (/r/), G (/g/), K (/k/), NG (/ŋ/), GH (/ɣ/), DH (/ð/), TS (/ts/), and CH (/x/) are approved as single-consonant syllable codas in both Everyday and Formal registers; each is one consonant, not a cluster.
 - LCH (L + CH), SCH (S + CH), ZHR (ZH + R), and ZHL (ZH + L) are approved as Formal-only two-consonant coda clusters. RCH (R + CH) is an Everyday cluster and is therefore also available in Formal, which inherits Everyday clusters.
-- W, H, Y, J, V, B, D, T, M, N, L, G, K, NG, GH, DH, TS, and CH are approved as single-consonant codas in both registers. ZHL (ZH + L) is an approved Formal-only coda cluster; other clusters containing these consonants require separate approval.
+- The complete single-consonant coda inventory is listed above. ZHL (ZH + L) is an approved Formal-only coda cluster; approval of an individual coda consonant does not automatically authorize clusters containing it.
 - Coda legality is separate from onset legality; approval of an onset cluster does not automatically permit it in coda position.
 
 The Formal coda inventory and additional special coda combinations remain under development.
@@ -1008,3 +1008,8 @@ At the time of this review, QK and QG were held as unapproved onsets pending sep
 ## Current three-consonant inventory audit (2026-12-29)
 
 The verified current inventory contains **147 Formal-only three-consonant syllable-onset clusters** and **58 Formal-only three-consonant syllable-coda clusters**, for **205 distinct position-specific approvals** in total. Every listed cluster is segmented into exactly three Aethryn consonant graphemes; multigraphs such as DH, SH, ZH, CH, GH, NG, TS, and TZ each count as one consonant. These approvals are independent by syllable position: an onset approval does not authorize the same sequence as a coda, or vice versa. Both three-consonant inventories are Formal-only under the current templates; Everyday remains limited to two consonants before and after the vowel. Formal-only status remains open to future Everyday review and is not a permanent exclusion.
+
+
+## Current single-consonant coda inventory audit (2026-12-29)
+
+The current approved single-consonant coda inventory contains **26 of Aethryn's 28 consonants**: TH, SH, ZH, S, Z, W, H, Y, J, V, F, B, P, D, T, M, N, L, R, G, K, NG, GH, DH, TS, and CH. Each is permitted as a single-consonant coda in both Everyday and Formal registers. Q and TZ are not currently approved as single-consonant codas; their presence in the alphabet does not itself grant coda permission. This inventory statement concerns single consonants only and does not grant permission to any consonant clusters.
