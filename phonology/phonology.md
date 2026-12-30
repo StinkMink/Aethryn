@@ -906,7 +906,8 @@ DR (D + R) is promoted from Formal-only to Everyday + Formal two-consonant coda 
 
 ## Script conventions
 
-- Write Aethryn horizontally from left to right. This establishes the normal line direction; it does not by itself determine punctuation, capitalization, or other orthographic conventions.
+- Write Aethryn horizontally from left to right.
+- Use a single-case writing system: each of the 34 characters has one standard glyph form, with no uppercase/lowercase pair or position-dependent case variant. Characters retain their normal design and proportions regardless of word or sentence position. This avoids creating a second parallel glyph set; decorative or calligraphic variants, if developed later, do not constitute a separate case system.
 
 - Written characters remain visually independent and do not connect to neighboring characters; Aethryn is not a cursive or joined script.
 - Separate words with ordinary visible spaces.
