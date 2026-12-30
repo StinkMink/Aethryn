@@ -107,6 +107,14 @@ The single consonants TH, SH, ZH, S (/s/), Z (/z/), W (/w/), H (/h/), Y (/j/), J
 
 The single-consonant coda inventory is listed above; all approved single-consonant codas are available in both Everyday and Formal registers. ZHL (ZH + L) is approved as an Everyday + Formal two-consonant coda cluster. Single-consonant coda approval does not automatically authorize clusters containing that consonant. Coda legality is independent of onset legality: approval of an onset cluster does not automatically permit it in coda position. Other Formal coda clusters and additional special combinations remain to be reviewed.
 
+### Word-level syllabification: intervocalic consonant sequences
+
+When multiple consonants occur between adjacent vowel nuclei, prefer the largest permitted onset for the following syllable. Assign as many of the intervening consonants as possible to that following onset, provided the resulting preceding coda (if any) is also permitted and both syllables remain within their register's approved templates. In schematic terms, prefer the greatest legal onset rather than splitting a sequence arbitrarily. This is a default preference, not an absolute rule; morphology, established word structure, and the need to preserve valid syllable structures may justify another division. An onset cluster must already be approved for the relevant register and position; this principle does not itself approve new clusters or expand either syllable template.
+
+### Musicality as a phonological design principle
+
+Aethryn should be designed to flow naturally and sound rhythmic, graceful, and potentially musical to an outside listener, while retaining enough contrast to express force, solemnity, sharpness, and other moods. Evaluate word-level sound patterns and later sentence-level rhythm not only for individual pronounceability, but also for how sounds connect across syllables and words. Favor smooth transitions and varied cadence without making words monotonous or sacrificing vowel clarity, consonant identity, phonotactic validity, or Aethryn's distinctive sound. Musicality is a guiding design goal, not permission to override approved syllable templates or cluster restrictions.
+
 ### Reserved future lexical and cultural concept: Orella
 
 - **Orella** is a reserved prospective special word/name for future development.
