@@ -1112,6 +1112,11 @@ All **28 approved consonants** in the Aethryn alphabet are available as a single
 
 ## Script conventions
 
+### Approved vowel vector masters
+
+The user approved the selectively smoothed cubic Bézier vector artwork for all six vowels: A, E, I, O, U, and AE. These separate SVG glyphs are the approved digital master artwork for the vowels and must preserve the original approved designs, proportions, distinctive terminals, and internal details. The original reference chart remains the visual source of truth. The user is adding the vector archive to the repository; do not assume or claim that the archive is already committed. The same selective cubic Bézier workflow may be used to vectorize the 28 consonants, with each result reviewed against its authoritative reference artwork before approval.
+
+
 - Write Aethryn horizontally from left to right.
 - Use a single-case writing system: each of the 34 characters has one standard glyph form, with no uppercase/lowercase pair or position-dependent case variant. Characters retain their normal design and proportions regardless of word or sentence position. This avoids creating a second parallel glyph set; decorative or calligraphic variants, if developed later, do not constitute a separate case system.
 - Write personal names, place names, titles, and other proper nouns using the ordinary Aethryn writing system. Do not add a general proper-noun marker or a separate class of proper-noun glyphs; meaning and context distinguish names. A unique glyph may be considered for Orella alone much later as an exceptional cultural or symbolic feature, but this remains an unresolved future possibility and does not establish a general marking system.
