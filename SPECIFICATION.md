@@ -65,6 +65,10 @@ Unstressed vowels may be shorter and somewhat less deliberately articulated in o
 
 Words retain their established lexical stress patterns in connected speech: first-syllable primary stress remains the default, and any optional secondary stress keeps its word-level morphological and rhythmic basis. Sentence-level emphasis may make a word or phrase more prominent, and expressive delivery may temporarily give an otherwise unstressed syllable greater prominence without changing that word's underlying lexical stress pattern. Speakers may vary stress strength, timing, pauses, and cadence according to meaning, contrast, emotion, and conversational rhythm. Less prominent words may be delivered more lightly. Neighboring words may flow together through natural coarticulation, but connected speech does not by itself merge syllables, erase their identities, or authorize changes to approved phonemes, vowel nuclei, syllable templates, or consonant-cluster permissions.
 
+### Consonant softening in connected speech
+
+Consonants may be articulated with less force or precision in ordinary and rapid speech, especially in fluent transitions between sounds and words. Their underlying phonological identities must remain recognizable. This may affect articulatory force, duration, or the sharpness of a release, but it does not authorize automatic consonant deletion, substitution, or a change to another phoneme. Natural coarticulation is welcome as long as neighboring consonants remain identifiable and approved syllable structures and cluster permissions are preserved. Careful and Formal speech may use more deliberate articulation; conversational delivery may be lighter. These are natural performance variations, not changes to the consonant inventory or phonotactic rules.
+
 The user selected a blend of moderate and complex phonology: Everyday favors flowing, simpler syllable patterns; Formal permits more elaborate clusters, selectively up to three consonants.
 
 Approved syllable templates, with exactly one vowel sound per syllable:
