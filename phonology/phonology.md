@@ -801,3 +801,8 @@ The verified current inventory contains **147 Formal-only three-consonant syllab
 ## Current single-consonant coda inventory audit (2026-12-29)
 
 The current approved single-consonant coda inventory contains **26 of Aethryn's 28 consonants**: TH, SH, ZH, S, Z, W, H, Y, J, V, F, B, P, D, T, M, N, L, R, G, K, NG, GH, DH, TS, and CH. Each is permitted as a single-consonant coda in both Everyday and Formal registers. Q and TZ are not currently approved as single-consonant codas; their presence in the alphabet does not itself grant coda permission. This inventory statement concerns single consonants only and does not grant permission to any consonant clusters.
+
+
+## Current single-consonant onset inventory audit (2026-12-29)
+
+All **28 approved consonants** in the Aethryn alphabet are available as a single-consonant syllable onset in both Everyday and Formal registers. This follows from the `(C)(C)V` onset slots in both syllable templates: a single C is one alphabet consonant, including multigraph characters such as DH, TH, SH, ZH, CH, GH, NG, TS, and TZ, and the single-character Q. This general single-consonant permission does not authorize any two- or three-consonant onset cluster; those remain individually approved and register-sensitive. Single-consonant onset permission also does not automatically grant coda permission.
