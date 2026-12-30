@@ -16,7 +16,7 @@ Two registers share one underlying language:
 
 The registers are not separate dialects and do not use different alphabets.
 
-## 2. Alphabet and phonology\n\n### Script character independence\nAll written Aethryn characters remain visually independent and do not connect to neighboring characters. The script is not cursive or joined. This decision establishes character separation only; it does not independently settle writing direction, spacing, punctuation, capitalization, or other orthographic conventions.
+## 2. Alphabet and phonology\n\n### Script character independence\nAll written Aethryn characters remain visually independent and do not connect to neighboring characters. The script is not cursive or joined. This decision establishes character separation only. Aethryn is written horizontally from left to right, words are separated by ordinary visible spaces, and familiar standard punctuation is used for now; punctuation conventions may be revised later.
 
 The alphabet contains 34 approved characters:
 
@@ -1115,4 +1115,4 @@ All **28 approved consonants** in the Aethryn alphabet are available as a single
 
 - Written characters remain visually independent and do not connect to neighboring characters; Aethryn is not a cursive or joined script.
 - Separate words with ordinary visible spaces.
-- These decisions establish character separation and word spacing only. They do not, by themselves, settle writing direction, punctuation, capitalization, line-breaking, or other orthographic conventions.
+- Use familiar, standard punctuation conventions for now, including periods, commas, question marks, and exclamation marks. Aethryn does not require a unique punctuation system at this stage; this practical convention may be revised later.
