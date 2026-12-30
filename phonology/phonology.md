@@ -142,6 +142,10 @@ Aethryn should be designed to flow naturally and sound rhythmic, graceful, and p
 - A unique glyph specifically for Orella may be considered much later as an exceptional cultural or symbolic design. This is only a future possibility, not an approved glyph or a general proper-noun marking rule.
 - Future work: determine what or whom Orella refers to; develop the associated mythology, history, cultural significance, and forms of reverence if appropriate; then confirm its canonical pronunciation, syllabification, spelling, and any related vocabulary consistently with the established phonology.
 
+### Approved vowel vector masters
+
+The user approved the selectively smoothed cubic Bézier vector artwork for all six vowels: A, E, I, O, U, and AE. These separate SVG glyphs are the approved digital master artwork for the vowels and must preserve the original approved designs, proportions, distinctive terminals, and internal details. The original reference chart remains the visual source of truth. The user is adding the vector archive to the repository; do not assume or claim that the archive is already committed. The same selective cubic Bézier workflow may be used to vectorize the 28 consonants, with each result reviewed against its authoritative reference artwork before approval.
+
 ## Glyph artwork
 
 All 34 glyph designs have been approved by the user. The user-supplied artwork is the source of truth. Do not recreate, substitute, or reinterpret designs from descriptions.
