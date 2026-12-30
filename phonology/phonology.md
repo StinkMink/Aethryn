@@ -910,4 +910,4 @@ DR (D + R) is promoted from Formal-only to Everyday + Formal two-consonant coda 
 
 - Written characters remain visually independent and do not connect to neighboring characters; Aethryn is not a cursive or joined script.
 - Separate words with ordinary visible spaces.
-- These decisions establish character separation and word spacing only. They do not, by themselves, settle writing direction, punctuation, capitalization, line-breaking, or other orthographic conventions.
+- Use familiar, standard punctuation conventions for now, including periods, commas, question marks, and exclamation marks. Aethryn does not require a unique punctuation system at this stage; this is a practical current convention that may be revised later.
