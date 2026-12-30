@@ -49,6 +49,10 @@ Pronunciation anchors:
 8. Vowel length is not automatically changed by doubling a vowel; length is lexical unless explicitly marked by a future rule.
 9. Default primary stress falls on the first syllable. Longer words may also carry optional secondary stress; its placement is guided by morphology and natural rhythmic flow rather than a fixed interval or mandatory pattern. Secondary stress does not displace first-syllable primary stress, and not every long word must have it. Allow stress patterns to support Aethryn's musicality while preserving natural variation; do not impose a rigid stress pattern solely to make words sound regular.
 
+### Sentence-level emphasis and connected speech
+
+Words retain their established lexical stress patterns in connected speech: first-syllable primary stress remains the default, and any optional secondary stress keeps its word-level morphological and rhythmic basis. Sentence-level emphasis may make a word or phrase more prominent, and expressive delivery may temporarily give an otherwise unstressed syllable greater prominence without changing that word's underlying lexical stress pattern. Speakers may vary stress strength, timing, pauses, and cadence according to meaning, contrast, emotion, and conversational rhythm. Less prominent words may be delivered more lightly. Neighboring words may flow together through natural coarticulation, but connected speech does not by itself merge syllables, erase their identities, or authorize changes to approved phonemes, vowel nuclei, syllable templates, or consonant-cluster permissions.
+
 ## Register-sensitive phonotactics
 
 The user selected a mixture of Moderate and Complex phonology.
