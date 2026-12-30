@@ -60,6 +60,12 @@ Approved syllable templates, with exactly one vowel sound per syllable:
 - Everyday: (C)(C)V(C)(C).
 - Formal: (C)(C)(C)V(C)(C)(C).
 
+### Word-level syllabification
+
+- When a single consonant occurs between two adjacent vowel nuclei, the default assigns it to the onset of the following syllable (V.CV), rather than the coda of the preceding syllable (VC.V), provided the resulting structure is permitted.
+- This is a forward-flowing default preference, not an absolute rule. Morphology, established word structure, and other phonotactic considerations may justify an alternative division.
+- The treatment of multiple consonants between vowel nuclei remains open for further word-level review; this single-consonant rule does not decide those cases.
+
 Approved cluster policy:
 - Everyday uses a growing core of familiar, pronounceable clusters; its initial inventory is a starting point, not a ceiling.
 - Formal retains all Everyday clusters and adds selected, deliberately approved clusters, including some three-consonant clusters.
@@ -97,6 +103,13 @@ DHB (D + H + B) is approved as a Formal-only three-consonant syllable onset clus
 - DHY (D + H + Y) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHY as a coda.
 
 - DHTH (D + H + TH) is approved as a Formal-only three-consonant syllable onset cluster. Everyday eligibility remains open for later consideration; this current Formal-only status is not a permanent exclusion. This approval applies only to onset position and does not approve DHTH as a coda.
+
+### Reserved future lexical and cultural concept: Orella
+
+- **Orella** is a reserved prospective special word/name for future development.
+- The user is considering it for something of exceptional cultural or spiritual importance, potentially a revered deity or a founder of Aethrynian society.
+- Its definitive meaning, referent, cultural and historical role, and final linguistic treatment are not yet decided. Do not treat Orella as an established deity, founder, canonical root, or finalized lexical entry.
+- Future work: determine what or whom Orella refers to; develop the associated mythology, history, cultural significance, and forms of reverence if appropriate; then confirm its canonical pronunciation, syllabification, spelling, and any related vocabulary consistently with the established phonology.
 
 ## 3. Word formation
 
