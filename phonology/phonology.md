@@ -64,6 +64,10 @@ Each syllable contains exactly one vowel sound.
 
 Here, C represents one consonant and V one vowel sound. TH, SH, ZH, CH, GH, NG, TS, TZ, DH, and Q each count as one consonant.
 
+### Word length and rhythmic variety
+
+Word length and rhythmic shape remain open: Aethryn has no fixed minimum or maximum number of syllables for a word, and no required or preferred word length. Short and long words, as well as varied combinations of syllable shapes, are welcome. Let vocabulary, morphology, meaning, and natural usage shape word length over time rather than imposing a rigid pattern. This flexibility does not relax the approved syllable templates, cluster permissions, or the one-vowel-nucleus-per-syllable rule.
+
 ### Word-level syllabification: intervocalic consonants
 
 When a single consonant occurs between two adjacent vowel nuclei, the default syllabification assigns that consonant to the onset of the following syllable rather than the coda of the preceding syllable. In schematic form, prefer V.CV over VC.V. This forward-flowing default applies when the resulting syllable structure is permitted. It is a preference, not an absolute rule; morphology, established word structure, or other phonotactic considerations may justify a different division. This rule establishes the default for a single intervocalic consonant only; the division of multiple consonants between vowel nuclei remains subject to further word-level review.
