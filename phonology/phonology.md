@@ -101,7 +101,7 @@ The single consonants TH, SH, ZH, S (/s/), Z (/z/), W (/w/), H (/h/), Y (/j/), J
 
 **Current Formal-only two-consonant coda set (2026-12-29): 4 clusters:** TZL, QH, KQ, and GQ. TL, TR, DL, DR, KNG, QCH, and CHQ were promoted to Everyday + Formal coda use in the latest review. Earlier promotions include LCH, SCH, QW, QY, NL, NR, VB, PM, TN, QGH, and QNG; ZHR and ZHL were promoted in an earlier review. QG and QK remain unapproved as Q-initial codas and are not included in this set. Everyday eligibility for the four retained clusters remains open to future review.
 
-The single-consonant coda inventory is listed above; all approved single-consonant codas are available in both Everyday and Formal registers. ZHL (ZH + L) is an approved Formal-only coda cluster. Single-consonant coda approval does not automatically authorize clusters containing that consonant. Coda legality is independent of onset legality: approval of an onset cluster does not automatically permit it in coda position. Other Formal coda clusters and additional special combinations remain to be reviewed.
+The single-consonant coda inventory is listed above; all approved single-consonant codas are available in both Everyday and Formal registers. ZHL (ZH + L) is approved as an Everyday + Formal two-consonant coda cluster. Single-consonant coda approval does not automatically authorize clusters containing that consonant. Coda legality is independent of onset legality: approval of an onset cluster does not automatically permit it in coda position. Other Formal coda clusters and additional special combinations remain to be reviewed.
 
 ## Glyph artwork
 
