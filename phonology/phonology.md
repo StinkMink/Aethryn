@@ -47,7 +47,7 @@ Pronunciation anchors:
 6. Adjacent vowel combinations are not restricted in advance: all combinations of the language's vowel nuclei may be considered in word formation. Do not impose arbitrary bans or frequency hierarchies solely because of vowel identity. Evaluate proposed words individually for natural pronunciation, smoothness, distinct vowel nuclei, syllable structure, and overall Aethryn sound. This is an open design principle, not a claim that every combination must be equally frequent or equally common in actual vocabulary; usage patterns may emerge naturally as the lexicon develops.
 7. No vowel is preferred or disfavored solely because of its position at the beginning or end of a word. Any approved vowel nucleus may occur in the first or final syllable, subject to the ordinary syllable templates and pronunciation principles. Words are not required to begin or end with a vowel, and no positional frequency pattern is imposed in advance; recurring tendencies may emerge naturally as the vocabulary develops.
 8. Vowel length is not automatically changed by doubling a vowel; length is lexical unless explicitly marked by a future rule.
-9. Default stress falls on the first syllable unless a marked exception is established.
+9. Default primary stress falls on the first syllable. Longer words may also carry optional secondary stress; its placement is guided by morphology and natural rhythmic flow rather than a fixed interval or mandatory pattern. Secondary stress does not displace first-syllable primary stress, and not every long word must have it. Allow stress patterns to support Aethryn's musicality while preserving natural variation; do not impose a rigid stress pattern solely to make words sound regular.
 
 ## Register-sensitive phonotactics
 
