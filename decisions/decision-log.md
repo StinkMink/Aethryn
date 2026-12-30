@@ -11,7 +11,7 @@ This file records decisions explicitly approved by the user. It is a concise ind
 
 ## Alphabet and phonology
 
-- 33 approved glyphs: 6 vowels and 27 consonants.
+- 34 approved characters: 6 vowels and 28 consonants.
 - TH, SH, ZH, CH, GH, NG, TS, TZ, and DH each count as one character and one consonant.
 - GH represents voiced velar fricative /ɣ/, the voiced counterpart to CH /x/.
 - NG represents voiced velar nasal /ŋ/, as in “sing.”
