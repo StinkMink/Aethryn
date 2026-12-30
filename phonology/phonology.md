@@ -505,7 +505,7 @@ ZHL (ZH + L) is approved as a two-consonant syllable onset cluster in both Every
 
 ## Q-initial two-consonant onset pronunciation review (2026-12-29)
 
-The current approved Formal-only Q-initial onset set was reviewed for articulatory clarity and suitability for Everyday speech. The earlier working estimate of 19 remaining clusters was stale; the canonical inventory contains eleven approved Q-initial onsets still marked Formal-only: QNG, QCH, QGH, QTS, QTZ, QP, QB, QT, QD, QH, and QJ. The following review retains their existing Formal-only status; Everyday eligibility remains open for future reconsideration.
+An earlier review examined the eleven approved Q-initial onsets that were Formal-only at that time: QNG, QCH, QGH, QTS, QTZ, QP, QB, QT, QD, QH, and QJ. The pronunciation guidance below records that review; it is a historical snapshot, not the current status. Subsequent decisions promoted QTS, QTZ, and QJ to Everyday + Formal onset use and separately approved QG as a Formal-only onset. The current Formal-only Q-initial onset set is QNG, QCH, QGH, QP, QB, QT, QD, QH, and QG (nine clusters). QK remains unapproved as an onset. Everyday eligibility for the nine Formal-only clusters remains open for future reconsideration.
 
 - QNG: preserve the uvular stop release before the velar nasal begins. The nearby posterior places are manageable because the sequence changes from oral closure to nasal resonance, but the compact back-of-mouth articulation remains marked.
 - QCH and QGH: preserve the complete uvular closure and release before the velar fricative. Their neighboring posterior places make the transition distinctive but require careful separation; GH retains its voiced frication.
