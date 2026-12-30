@@ -143,9 +143,9 @@ Aethryn should be designed to flow naturally and sound rhythmic, graceful, and p
 
 ## Glyph artwork
 
-All 32 glyph designs have been approved by the user. The user-supplied artwork is the source of truth. Do not recreate, substitute, or reinterpret designs from descriptions.
+All 34 glyph designs have been approved by the user. The user-supplied artwork is the source of truth. Do not recreate, substitute, or reinterpret designs from descriptions.
 
-The following documentation remains to be added from the source artwork:
+The Q and TZ glyph reference artwork has also been supplied; its visual designs are authoritative, while explanatory text, sample pronunciations, and sample words in that chart are not linguistic authority. The approved phonological inventory remains authoritative for their sounds and identities. All written characters are visually independent and do not connect to neighboring characters.\n\nThe following documentation remains to be added from the source artwork:
 - Individual glyph image/vector.
 - Latin transliteration and phoneme.
 - Stroke order.
