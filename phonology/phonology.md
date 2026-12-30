@@ -45,8 +45,9 @@ Pronunciation anchors:
 4. Adjacent ordinary vowels normally form separate syllable nuclei.
 5. Transitions between adjacent vowel nuclei are naturally variable, with smooth connection as the default. Vowels remain distinct and independently identifiable; repeated vowels do not collapse into one prolonged nucleus, and contrasting vowels may have a slightly more noticeable transition where natural. Delivery may vary with emphasis, formality, emotion, or cadence, without changing the underlying syllable structure. This is a pronunciation preference, not permission to create diphthongs or combine vowel nuclei.
 6. Adjacent vowel combinations are not restricted in advance: all combinations of the language's vowel nuclei may be considered in word formation. Do not impose arbitrary bans or frequency hierarchies solely because of vowel identity. Evaluate proposed words individually for natural pronunciation, smoothness, distinct vowel nuclei, syllable structure, and overall Aethryn sound. This is an open design principle, not a claim that every combination must be equally frequent or equally common in actual vocabulary; usage patterns may emerge naturally as the lexicon develops.
-7. Vowel length is not automatically changed by doubling a vowel; length is lexical unless explicitly marked by a future rule.
-8. Default stress falls on the first syllable unless a marked exception is established.
+7. No vowel is preferred or disfavored solely because of its position at the beginning or end of a word. Any approved vowel nucleus may occur in the first or final syllable, subject to the ordinary syllable templates and pronunciation principles. Words are not required to begin or end with a vowel, and no positional frequency pattern is imposed in advance; recurring tendencies may emerge naturally as the vocabulary develops.
+8. Vowel length is not automatically changed by doubling a vowel; length is lexical unless explicitly marked by a future rule.
+9. Default stress falls on the first syllable unless a marked exception is established.
 
 ## Register-sensitive phonotactics
 
