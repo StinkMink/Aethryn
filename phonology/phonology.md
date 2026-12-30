@@ -53,6 +53,10 @@ Pronunciation anchors:
 
 Words retain their established lexical stress patterns in connected speech: first-syllable primary stress remains the default, and any optional secondary stress keeps its word-level morphological and rhythmic basis. Sentence-level emphasis may make a word or phrase more prominent, and expressive delivery may temporarily give an otherwise unstressed syllable greater prominence without changing that word's underlying lexical stress pattern. Speakers may vary stress strength, timing, pauses, and cadence according to meaning, contrast, emotion, and conversational rhythm. Less prominent words may be delivered more lightly. Neighboring words may flow together through natural coarticulation, but connected speech does not by itself merge syllables, erase their identities, or authorize changes to approved phonemes, vowel nuclei, syllable templates, or consonant-cluster permissions.
 
+### Vowel reduction in connected speech
+
+Unstressed vowels may be shorter and somewhat less deliberately articulated in ordinary or rapid speech. Their phonological quality and identity must remain those of the underlying Aethryn vowel; do not introduce automatic schwa-like neutralization, substitution, or merging between vowel categories. Careful and Formal speech may use more deliberate articulation, while natural conversational pace may soften articulatory precision without changing vowel quality. Emphasis or expressive delivery may lengthen a vowel. These variations affect duration and degree of articulatory precision only; they do not change vowel inventory, syllable nuclei, or the one-vowel-sound-per-syllable rule.
+
 ## Register-sensitive phonotactics
 
 The user selected a mixture of Moderate and Complex phonology.
