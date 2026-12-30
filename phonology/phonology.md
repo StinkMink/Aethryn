@@ -87,6 +87,8 @@ DHGH (D + H + GH) is approved as a Formal-only three-consonant syllable onset cl
 
 The Everyday onset inventory is an initial core rather than a hard limit. Additional clusters may be approved for Everyday when they support natural, flowing ordinary speech; complexity alone is not a reason to reserve a cluster for Formal.
 
+**Current Everyday two-consonant onset total (2026-12-29): 51.** This count includes the initial core and later Everyday promotions, including QTS, QTZ, and QJ. The initial list above is a historical starting inventory, not the complete current register inventory; later decisions determine current status.
+
 ### Initial Everyday syllable-coda inventory
 
 The following two-consonant syllable-ending clusters are approved as the initial Everyday coda inventory, not as an exhaustive list:
@@ -94,6 +96,8 @@ The following two-consonant syllable-ending clusters are approved as the initial
 LT, NT, ND, MP, NK, ST, RK, RM, RN, LD, LK, RT, NTH, LTH, RTH, STH, MTH, NCH, RCH, LP, RP, RZ, LN, LM, LS, LZ, RS, NS, NZ, PS, KS, SP, SK, RB, RD, NF, NV, MF, MV, GZ.
 
 The single consonants TH, SH, ZH, S (/s/), Z (/z/), W (/w/), H (/h/), Y (/j/), J (/dʒ/), V (/v/), F (/f/), B (/b/), P (/p/), D (/d/), T (/t/), M (/m/), N (/n/), L (/l/), R (/r/), G (/g/), K (/k/), NG (/ŋ/), GH (/ɣ/), DH (/ð/), TS (/ts/), and CH (/x/) are approved as syllable codas in both Everyday and Formal registers. Each is one consonant, not a cluster. NTH (N + TH), LTH (L + TH), RTH (R + TH), STH (S + TH), MTH (M + TH), and NCH (N + CH) are approved Everyday two-consonant coda clusters. CH and TH each count as one consonant. LCH (L + CH), SCH (S + CH), ZHR (ZH + R), and ZHL (ZH + L) are approved as Formal-only two-consonant coda clusters. RCH (R + CH) is approved as an Everyday two-consonant coda cluster; as with other Everyday clusters, it is also available in Formal. LP (/lp/), RP (/rp/), and RZ (/rz/) are approved as Everyday two-consonant coda clusters and are therefore also available in Formal. LN (L + N), LM (L + M), LS (L + S), LZ (L + Z), RS (R + S), NS (N + S), NZ (N + Z), PS (P + S), KS (K + S), SP (S + P), SK (S + K), RB (R + B), and RD (R + D) are approved as Everyday two-consonant coda clusters and are therefore also available in Formal. NF (N + F), NV (N + V), MF (M + F), MV (M + V), and GZ (G + Z) are approved as Everyday two-consonant coda clusters and are therefore also available in Formal.
+
+**Current Everyday two-consonant coda total (2026-12-29): 232.** This count includes the initial core and all later Everyday promotions. The initial list above is a historical starting inventory, not the complete current register inventory; later decisions determine current status. Formal-only coda clusters are not included.
 
 W, H, Y, J, V, B, D, T, M, N, L, G, K, NG, GH, DH, TS, and CH are approved as single-consonant codas in both registers. ZHL (ZH + L) is an approved Formal-only coda cluster; other clusters containing these consonants require separate approval. Coda legality is independent of onset legality. Approval of an onset cluster does not automatically permit it in coda position. Other Formal coda clusters and additional special combinations remain to be reviewed.
 
