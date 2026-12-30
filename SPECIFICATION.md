@@ -63,6 +63,10 @@ Approved syllable templates, with exactly one vowel sound per syllable:
 - Everyday: (C)(C)V(C)(C).
 - Formal: (C)(C)(C)V(C)(C)(C).
 
+### Word length and rhythmic variety
+
+- Word length and rhythmic shape remain open: Aethryn has no fixed minimum or maximum number of syllables for a word, and no required or preferred word length. Short and long words, as well as varied combinations of syllable shapes, are welcome. Let vocabulary, morphology, meaning, and natural usage shape word length over time rather than imposing a rigid pattern. This flexibility does not relax the approved syllable templates, cluster permissions, or the one-vowel-nucleus-per-syllable rule.
+
 ### Word-level syllabification
 
 - When a single consonant occurs between two adjacent vowel nuclei, the default assigns it to the onset of the following syllable (V.CV), rather than the coda of the preceding syllable (VC.V), provided the resulting structure is permitted.
