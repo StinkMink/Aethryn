@@ -54,7 +54,7 @@ This file records decisions explicitly approved by the user. It is a concise ind
 - H (/h/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing H require separate approval.
 - Y (/j/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing Y require separate approval.
 - J (/dʒ/) is approved as a single-consonant syllable coda in both Everyday and Formal registers. Clusters containing J require separate approval.
-- ZHL (ZH + L) is approved as a Formal-only two-consonant coda cluster; it is not approved as an Everyday coda. This coda approval is independent of its unapproved onset status.
+- ZHL (ZH + L) was initially approved as a Formal-only two-consonant coda cluster and was later promoted to Everyday + Formal coda use. This coda approval is independent of its onset status.
 - Coda legality is separate from onset legality; onset approval does not automatically permit the same cluster in coda position. Additional Formal coda combinations remain under review.
 - User-supplied glyph artwork is authoritative. The CH expansion sheet `artwork/Aethryn Consonants_CH.jpg` is committed; the original seven-chart archive's transfer status remains documented in the artwork README.
 
