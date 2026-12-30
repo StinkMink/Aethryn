@@ -61,6 +61,10 @@ Each syllable contains exactly one vowel sound.
 
 Here, C represents one consonant and V one vowel sound. TH, SH, ZH, CH, GH, NG, TS, TZ, DH, and Q each count as one consonant.
 
+### Word-level syllabification: intervocalic consonants
+
+When a single consonant occurs between two adjacent vowel nuclei, the default syllabification assigns that consonant to the onset of the following syllable rather than the coda of the preceding syllable. In schematic form, prefer V.CV over VC.V. This forward-flowing default applies when the resulting syllable structure is permitted. It is a preference, not an absolute rule; morphology, established word structure, or other phonotactic considerations may justify a different division. This rule establishes the default for a single intervocalic consonant only; the division of multiple consonants between vowel nuclei remains subject to further word-level review.
+
 ### Approved consonant-cluster policy
 
 - Everyday uses a growing core of familiar, pronounceable clusters; its initial inventory is a starting point, not a ceiling.
@@ -102,6 +106,13 @@ The single consonants TH, SH, ZH, S (/s/), Z (/z/), W (/w/), H (/h/), Y (/j/), J
 **Current Formal-only two-consonant coda set (2026-12-29): 4 clusters:** TZL, QH, KQ, and GQ. TL, TR, DL, DR, KNG, QCH, and CHQ were promoted to Everyday + Formal coda use in the latest review. Earlier promotions include LCH, SCH, QW, QY, NL, NR, VB, PM, TN, QGH, and QNG; ZHR and ZHL were promoted in an earlier review. QG and QK remain unapproved as Q-initial codas and are not included in this set. Everyday eligibility for the four retained clusters remains open to future review.
 
 The single-consonant coda inventory is listed above; all approved single-consonant codas are available in both Everyday and Formal registers. ZHL (ZH + L) is approved as an Everyday + Formal two-consonant coda cluster. Single-consonant coda approval does not automatically authorize clusters containing that consonant. Coda legality is independent of onset legality: approval of an onset cluster does not automatically permit it in coda position. Other Formal coda clusters and additional special combinations remain to be reviewed.
+
+### Reserved future lexical and cultural concept: Orella
+
+- **Orella** is a reserved prospective special word/name for future development.
+- The user is considering it for something of exceptional cultural or spiritual importance, potentially a revered deity or a founder of Aethrynian society.
+- Its definitive meaning, referent, cultural and historical role, and final linguistic treatment are not yet decided. Do not treat Orella as an established deity, founder, canonical root, or finalized lexical entry.
+- Future work: determine what or whom Orella refers to; develop the associated mythology, history, cultural significance, and forms of reverence if appropriate; then confirm its canonical pronunciation, syllabification, spelling, and any related vocabulary consistently with the established phonology.
 
 ## Glyph artwork
 
