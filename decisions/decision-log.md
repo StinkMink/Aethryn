@@ -890,3 +890,5 @@ All **28 approved consonants** in the Aethryn alphabet are available as a single
 
 - 2026-12-30: Approved visually independent written characters and ordinary visible spaces between words. Aethryn characters remain separate and do not connect to neighboring characters; the script is not cursive or joined. Words are separated by normal visible spaces. These decisions establish character separation and word spacing only; writing direction, punctuation, capitalization, line-breaking, and other orthographic conventions remain undecided.
 - 2026-12-30: Approved left-to-right writing direction. Aethryn is written horizontally from left to right. This establishes the normal line direction only; punctuation, capitalization, and other orthographic conventions remain separately undecided.
+
+- 2026-12-30: Approved familiar, standard punctuation for Aethryn for the present. Use conventional marks such as periods, commas, question marks, and exclamation marks rather than designing a unique punctuation system now. This is a provisional practical convention and may be revisited or changed later.
