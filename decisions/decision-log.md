@@ -58,6 +58,8 @@ This file records decisions explicitly approved by the user. It is a concise ind
 - Coda legality is separate from onset legality; onset approval does not automatically permit the same cluster in coda position. Additional Formal coda combinations remain under review.
 - User-supplied glyph artwork is authoritative. The CH expansion sheet `artwork/Aethryn Consonants_CH.jpg` is committed; the original seven-chart archive's transfer status remains documented in the artwork README.
 
+- 2026-12-29: Confirmed R (/r/) as an approved single-consonant syllable coda in both Everyday and Formal registers, matching the established phonology inventory. Aethryn's tapped or rolled rhotic remains an independently audible consonant in final position and provides a natural resonant syllable ending. This confirmation does not authorize any R-containing cluster; each cluster still requires separate, position-specific approval.
+
 ## Word formation
 
 - Roots represent fundamental concepts.
@@ -799,3 +801,8 @@ A decision is added here only after explicit approval. Proposals, examples, and 
 
 
 - 2026-12-29: Completed a cross-file audit of the three-consonant inventories. The verified current inventory contains 147 Formal-only three-consonant syllable-onset clusters and 58 Formal-only three-consonant syllable-coda clusters, for 205 distinct position-specific approvals. Every cluster is segmented into exactly three Aethryn consonant graphemes, counting each approved multigraph as one consonant. Onset and coda permissions remain independent; neither position's approval transfers to the other. Both three-consonant inventories remain Formal-only under the current templates, while Everyday remains limited to two consonants at each syllable edge. Formal-only status remains open to future Everyday review and is not a permanent exclusion.
+
+
+## Current single-consonant coda inventory audit (2026-12-29)
+
+The current approved single-consonant coda inventory contains **26 of Aethryn's 28 consonants**: TH, SH, ZH, S, Z, W, H, Y, J, V, F, B, P, D, T, M, N, L, R, G, K, NG, GH, DH, TS, and CH. Each is permitted as a single-consonant coda in both Everyday and Formal registers. Q and TZ are not currently approved as single-consonant codas; their presence in the alphabet does not itself grant coda permission. This inventory statement concerns single consonants only and does not grant permission to any consonant clusters.
