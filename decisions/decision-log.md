@@ -60,6 +60,9 @@ This file records decisions explicitly approved by the user. It is a concise ind
 
 - 2026-12-29: Confirmed R (/r/) as an approved single-consonant syllable coda in both Everyday and Formal registers, matching the established phonology inventory. Aethryn's tapped or rolled rhotic remains an independently audible consonant in final position and provides a natural resonant syllable ending. This confirmation does not authorize any R-containing cluster; each cluster still requires separate, position-specific approval.
 
+- 2026-12-30: Established the default word-level syllabification preference for a single consonant between adjacent vowel nuclei: assign the consonant to the onset of the following syllable (V.CV), rather than the coda of the preceding syllable (VC.V), when the resulting structure is permitted. This favors Aethryn's preferred forward-flowing rhythm. The preference is not absolute; morphology, established word structure, or other phonotactic considerations may justify an alternative. Multi-consonant intervocalic sequences remain open for separate review.
+- 2026-12-30: Reserved **Orella** as a prospective special Aethryn word/name for future lexical and cultural development. It may ultimately refer to a revered deity or a founder of Aethrynian society, but no referent or meaning has been finalized. Future work includes deciding its identity and significance, developing any associated mythology/history and cultural practices, and confirming its canonical pronunciation, syllabification, spelling, and related vocabulary. Until then, Orella is not an established deity, founder, canonical root, or finalized lexical entry.
+
 ## Word formation
 
 - Roots represent fundamental concepts.
