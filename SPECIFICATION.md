@@ -135,6 +135,7 @@ Aethryn should be designed to flow naturally and sound rhythmic, graceful, and p
 - **Orella** is a reserved prospective special word/name for future development.
 - The user is considering it for something of exceptional cultural or spiritual importance, potentially a revered deity or a founder of Aethrynian society.
 - Its definitive meaning, referent, cultural and historical role, and final linguistic treatment are not yet decided. Do not treat Orella as an established deity, founder, canonical root, or finalized lexical entry.
+- A unique glyph specifically for Orella may be considered much later as an exceptional cultural or symbolic design. This is only a future possibility, not an approved glyph or a general proper-noun marking rule.
 - Future work: determine what or whom Orella refers to; develop the associated mythology, history, cultural significance, and forms of reverence if appropriate; then confirm its canonical pronunciation, syllabification, spelling, and any related vocabulary consistently with the established phonology.
 
 ## 3. Word formation
@@ -1113,6 +1114,7 @@ All **28 approved consonants** in the Aethryn alphabet are available as a single
 
 - Write Aethryn horizontally from left to right.
 - Use a single-case writing system: each of the 34 characters has one standard glyph form, with no uppercase/lowercase pair or position-dependent case variant. Characters retain their normal design and proportions regardless of word or sentence position. This avoids creating a second parallel glyph set; decorative or calligraphic variants, if developed later, do not constitute a separate case system.
+- Write personal names, place names, titles, and other proper nouns using the ordinary Aethryn writing system. Do not add a general proper-noun marker or a separate class of proper-noun glyphs; meaning and context distinguish names. A unique glyph may be considered for Orella alone much later as an exceptional cultural or symbolic feature, but this remains an unresolved future possibility and does not establish a general marking system.
 
 - Written characters remain visually independent and do not connect to neighboring characters; Aethryn is not a cursive or joined script.
 - Separate words with ordinary visible spaces.
