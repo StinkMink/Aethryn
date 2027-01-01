@@ -924,3 +924,8 @@ DR (D + R) is promoted from Formal-only to Everyday + Formal two-consonant coda 
 - Use familiar, standard punctuation conventions for now, including periods, commas, question marks, and exclamation marks. Aethryn does not require a unique punctuation system at this stage; this is a practical current convention that may be revised later.
 
 - Preserve the approved artwork as the authoritative visual design for each Aethryn glyph. Many glyphs may already be crisp and well defined and should remain faithful to their existing forms. Apply only selective, minor refinements where genuinely needed to improve construction, consistency, or readability; do not redesign glyphs merely for uniformity. Any refinement must retain the glyph's identity, distinctive proportions, and intended character.
+
+
+## Typeface prototype metrics (approved 2027-01-01)
+
+The initial installable font prototype uses 1,000 units per em, an 818-unit main glyph height, and a baseline at 0. The initial left and right side bearings are 64 units; advance widths remain individual and proportional to each glyph. Optical spacing and pair-specific kerning are to be evaluated in rendered text. Initial font vertical metrics are ascent 900 and descent -200. The SVG masters remain authoritative and are not modified by font-specific scaling or positioning. For local prototype testing, the 34 characters are provisionally mapped to U+E000–U+E021 in canonical inventory order. These are private-use prototype values only, not official Unicode assignments; transliteration, input, punctuation, kerning, and translator integration remain future tasks.
