@@ -1130,3 +1130,10 @@ The user approved the selectively smoothed cubic Bézier vector artwork for all 
 - Use familiar, standard punctuation conventions for now, including periods, commas, question marks, and exclamation marks. Aethryn does not require a unique punctuation system at this stage; this practical convention may be revised later.
 
 - Preserve the approved artwork as the authoritative visual design for each Aethryn glyph. Many glyphs may already be crisp and well defined and should remain faithful to their existing forms. Apply only selective, minor refinements where genuinely needed to improve construction, consistency, or readability; do not redesign glyphs merely for uniformity. Any refinement must retain the glyph's identity, distinctive proportions, and intended character.
+
+
+## Typeface prototype metrics (approved 2027-01-01)
+
+The first installable Aethryn typeface prototype uses a 1,000-unit em. The common main glyph design height is 818 font units, with the baseline at 0 and the main glyph top at 818. The initial left and right side bearings are 64 units each. Glyph advance widths remain individual and proportional to each glyph's shape; optical spacing and any pair-specific kerning are evaluated through rendered text rather than forcing identical widths or gaps. Font vertical metrics initially use an ascent of 900 and descent of -200 to leave room for future extensions and marks. The approved SVG masters remain the source of truth; font construction scales and positions outlines without silently changing the SVG artwork.
+
+For local prototype testing only, the 34 characters are provisionally mapped to U+E000–U+E021 in the canonical inventory order (six vowels, then 28 consonants). These are Private Use Area values, not official Unicode assignments. The mapping may change before any formal encoding proposal. Transliteration conversion, keyboard/input, punctuation mapping, kerning, and translator integration remain separate implementation tasks.
